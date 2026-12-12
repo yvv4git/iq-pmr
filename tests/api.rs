@@ -5,6 +5,7 @@ use axum::http::{Request, StatusCode};
 use axum::Router;
 use iq_pmr::adaptors::bank::JsonBank;
 use iq_pmr::adaptors::http::build_router;
+use iq_pmr::adaptors::i18n::Catalog;
 use iq_pmr::adaptors::memory::MemorySessionStore;
 use iq_pmr::adaptors::svg::SvgRenderer;
 use iq_pmr::application::Application;
@@ -17,8 +18,9 @@ fn app() -> Router {
     let sessions = Arc::new(MemorySessionStore::new());
     let renderer = Arc::new(SvgRenderer);
     let application = Arc::new(Application::new(bank, sessions, renderer));
+    let translator = Arc::new(Catalog::load());
 
-    build_router(application)
+    build_router(application, translator)
 }
 
 async fn json(response: axum::response::Response) -> Value {
@@ -154,4 +156,60 @@ async fn unknown_session_is_not_found() {
         .unwrap();
 
     assert_eq!(response.status(), StatusCode::NOT_FOUND);
+}
+
+#[tokio::test]
+async fn dictionary_returns_english_messages() {
+    let response = app()
+        .oneshot(
+            Request::builder()
+                .uri("/api/i18n/en")
+                .body(Body::empty())
+                .unwrap(),
+        )
+        .await
+        .unwrap();
+
+    assert_eq!(response.status(), StatusCode::OK);
+
+    let dictionary = json(response).await;
+    assert_eq!(dictionary["intro.start"], "Start test");
+    assert_eq!(dictionary["game.progress"], "Item {answered} of {total}");
+}
+
+#[tokio::test]
+async fn error_is_localized_by_query_parameter() {
+    let response = app()
+        .oneshot(
+            Request::builder()
+                .uri("/api/sessions/00000000-0000-0000-0000-000000000000?lang=en")
+                .body(Body::empty())
+                .unwrap(),
+        )
+        .await
+        .unwrap();
+
+    assert_eq!(response.status(), StatusCode::NOT_FOUND);
+
+    let body = json(response).await;
+    assert_eq!(body["error"], "Session not found");
+}
+
+#[tokio::test]
+async fn error_is_localized_by_accept_language() {
+    let response = app()
+        .oneshot(
+            Request::builder()
+                .uri("/api/sessions/00000000-0000-0000-0000-000000000000")
+                .header("accept-language", "en-US,en;q=0.9")
+                .body(Body::empty())
+                .unwrap(),
+        )
+        .await
+        .unwrap();
+
+    assert_eq!(response.status(), StatusCode::NOT_FOUND);
+
+    let body = json(response).await;
+    assert_eq!(body["error"], "Session not found");
 }

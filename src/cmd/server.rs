@@ -4,6 +4,7 @@ use tokio::signal;
 
 use crate::adaptors::bank::JsonBank;
 use crate::adaptors::http::build_router;
+use crate::adaptors::i18n::Catalog;
 use crate::adaptors::memory::MemorySessionStore;
 use crate::adaptors::svg::SvgRenderer;
 use crate::application::Application;
@@ -21,8 +22,9 @@ pub async fn run() -> Result<(), Box<dyn std::error::Error>> {
     let sessions = Arc::new(MemorySessionStore::new());
     let renderer = Arc::new(SvgRenderer);
     let application = Arc::new(Application::new(bank, sessions, renderer));
+    let translator = Arc::new(Catalog::load());
 
-    let app = build_router(application);
+    let app = build_router(application, translator);
 
     let listener = tokio::net::TcpListener::bind(&config.bind_addr).await?;
     tracing::info!(addr = %config.bind_addr, "listening");

@@ -33,6 +33,29 @@ body {
   margin-bottom: 24px;
 }
 
+.lang-switch {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.lang {
+  padding: 6px 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--panel);
+  color: var(--muted);
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.lang.active {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
 .header h1 {
   margin: 0 0 8px;
   font-size: 1.75rem;

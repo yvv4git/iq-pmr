@@ -1,20 +1,9 @@
-#[derive(Debug)]
+#[derive(Debug, Clone, PartialEq, Eq)]
 pub enum AppError {
     NotFound,
-    Conflict(String),
-    BadRequest(String),
-}
-
-impl AppError {
-    pub fn not_found() -> Self {
-        Self::NotFound
-    }
-
-    pub fn conflict(message: impl Into<String>) -> Self {
-        Self::Conflict(message.into())
-    }
-
-    pub fn bad_request(message: impl Into<String>) -> Self {
-        Self::BadRequest(message.into())
-    }
+    UnknownItem(u32),
+    OptionOutOfRange(usize),
+    AlreadyFinished,
+    OutOfOrder,
+    NotFinished,
 }

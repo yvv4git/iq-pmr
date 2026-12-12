@@ -50,7 +50,7 @@ impl Application {
     }
 
     pub fn get_session(&self, id: Uuid) -> Result<SessionState, AppError> {
-        let session = self.sessions.get(id).ok_or_else(AppError::not_found)?;
+        let session = self.sessions.get(id).ok_or(AppError::NotFound)?;
         let item = self.current_item(&session);
 
         Ok(SessionState { session, item })
@@ -62,17 +62,12 @@ impl Application {
         number: u32,
         option: usize,
     ) -> Result<SessionState, AppError> {
-        let mut session = self.sessions.get(id).ok_or_else(AppError::not_found)?;
+        let mut session = self.sessions.get(id).ok_or(AppError::NotFound)?;
 
-        let item = self
-            .bank
-            .get(number)
-            .ok_or_else(|| AppError::bad_request(format!("unknown item {number}")))?;
+        let item = self.bank.get(number).ok_or(AppError::UnknownItem(number))?;
 
         if option >= item.options.len() {
-            return Err(AppError::bad_request(format!(
-                "option {option} is out of range"
-            )));
+            return Err(AppError::OptionOutOfRange(option));
         }
 
         core::session::record_answer(&mut session, number, option).map_err(map_session_error)?;
@@ -84,10 +79,10 @@ impl Application {
     }
 
     pub fn result(&self, id: Uuid) -> Result<Score, AppError> {
-        let session = self.sessions.get(id).ok_or_else(AppError::not_found)?;
+        let session = self.sessions.get(id).ok_or(AppError::NotFound)?;
 
         if !session.finished {
-            return Err(AppError::conflict("session is not finished"));
+            return Err(AppError::NotFinished);
         }
 
         let correct = session
@@ -115,8 +110,8 @@ impl Application {
 
 fn map_session_error(error: SessionError) -> AppError {
     match error {
-        SessionError::NotFound => AppError::not_found(),
-        SessionError::Finished => AppError::conflict(error.to_string()),
-        SessionError::OutOfOrder => AppError::bad_request(error.to_string()),
+        SessionError::NotFound => AppError::NotFound,
+        SessionError::Finished => AppError::AlreadyFinished,
+        SessionError::OutOfOrder => AppError::OutOfOrder,
     }
 }

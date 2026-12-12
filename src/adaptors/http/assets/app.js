@@ -14,7 +14,42 @@ const els = {
   restart: document.getElementById("restart"),
 };
 
+const SUPPORTED = ["ru", "en"];
+const DEFAULT_LOCALE = "ru";
+
+let locale = initialLocale();
+let messages = {};
 let session = null;
+let currentView = null;
+
+function initialLocale() {
+  const fromQuery = new URLSearchParams(location.search).get("lang");
+  if (SUPPORTED.includes(fromQuery)) {
+    return fromQuery;
+  }
+
+  const match = document.cookie.match(/(?:^|;\s*)pmr_lang=([^;]+)/);
+  if (match && SUPPORTED.includes(match[1])) {
+    return match[1];
+  }
+
+  const preferred = (navigator.language || DEFAULT_LOCALE).slice(0, 2).toLowerCase();
+  return SUPPORTED.includes(preferred) ? preferred : DEFAULT_LOCALE;
+}
+
+function t(key, params) {
+  let text = messages[key] ?? key;
+  if (params) {
+    for (const [name, value] of Object.entries(params)) {
+      text = text.split(`{${name}}`).join(String(value));
+    }
+  }
+  return text;
+}
+
+function api(path) {
+  return `${path}${path.includes("?") ? "&" : "?"}lang=${locale}`;
+}
 
 async function request(url, options) {
   const response = await fetch(url, options);
@@ -23,6 +58,49 @@ async function request(url, options) {
     throw new Error(payload.error || `HTTP ${response.status}`);
   }
   return payload;
+}
+
+function applyStatic() {
+  document.documentElement.lang = locale;
+  document.title = t("app.title");
+
+  document.querySelectorAll("[data-i18n]").forEach((element) => {
+    element.textContent = t(element.dataset.i18n);
+  });
+
+  document.querySelectorAll("[data-i18n-aria]").forEach((element) => {
+    element.setAttribute("aria-label", t(element.dataset.i18nAria));
+  });
+
+  document.querySelectorAll("[data-lang]").forEach((button) => {
+    button.classList.toggle("active", button.dataset.lang === locale);
+  });
+}
+
+async function loadMessages() {
+  messages = await request(`/api/i18n/${locale}`);
+  applyStatic();
+}
+
+async function switchLocale(next) {
+  if (!SUPPORTED.includes(next) || next === locale) {
+    return;
+  }
+
+  locale = next;
+  document.cookie = `pmr_lang=${locale}; path=/; max-age=31536000; samesite=lax`;
+
+  const url = new URL(location.href);
+  url.searchParams.set("lang", locale);
+  history.replaceState(null, "", url);
+
+  await loadMessages();
+
+  if (currentView) {
+    renderSession(currentView);
+  } else {
+    show(els.intro);
+  }
 }
 
 function show(section) {
@@ -64,8 +142,12 @@ function renderItem(item) {
 }
 
 function renderSession(view) {
+  currentView = view;
   session = { id: view.session_id, total: view.total };
-  els.progress.textContent = `Задание ${view.answered + 1} из ${view.total}`;
+  els.progress.textContent = t("game.progress", {
+    answered: view.answered + 1,
+    total: view.total,
+  });
   els.hint.textContent = "";
 
   if (view.finished) {
@@ -80,7 +162,7 @@ function renderSession(view) {
 async function start() {
   clearError();
   try {
-    const view = await request("/api/sessions", { method: "POST" });
+    const view = await request(api("/api/sessions"), { method: "POST" });
     renderSession(view);
   } catch (error) {
     showError(error);
@@ -94,7 +176,7 @@ async function submit(number, option) {
   });
 
   try {
-    const view = await request(`/api/sessions/${session.id}/answers`, {
+    const view = await request(api(`/api/sessions/${session.id}/answers`), {
       method: "POST",
       headers: { "content-type": "application/json" },
       body: JSON.stringify({ number, option }),
@@ -107,7 +189,7 @@ async function submit(number, option) {
 
 async function loadResult() {
   try {
-    const result = await request(`/api/sessions/${session.id}/result`);
+    const result = await request(api(`/api/sessions/${session.id}/result`));
     els.correct.textContent = `${result.correct} / ${result.total}`;
     els.percentile.textContent = `${result.percentile}`;
     els.iq.textContent = `${result.iq}`;
@@ -119,3 +201,8 @@ async function loadResult() {
 
 els.start.addEventListener("click", start);
 els.restart.addEventListener("click", start);
+document.querySelectorAll("[data-lang]").forEach((button) => {
+  button.addEventListener("click", () => switchLocale(button.dataset.lang));
+});
+
+loadMessages().catch(showError);
