@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Прогрессивные матрицы Равена</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="header">
+      <h1>Прогрессивные матрицы Равена</h1>
+      <p class="subtitle">Выберите вариант, который логически завершает матрицу 3×3.</p>
+    </header>
+
+    <section id="intro" class="panel">
+      <p>Тест состоит из заданий с растущей сложностью. Отвечайте по одному заданию за раз.</p>
+      <button id="start" class="primary" type="button">Начать тест</button>
+    </section>
+
+    <section id="game" class="panel hidden" aria-live="polite">
+      <div class="meta">
+        <span id="progress">Задание 1</span>
+        <span id="score-hint" class="muted"></span>
+      </div>
+
+      <div id="matrix" class="matrix" aria-label="Матрица"></div>
+
+      <div id="options" class="options" aria-label="Варианты ответа"></div>
+    </section>
+
+    <section id="result" class="panel hidden" aria-live="polite">
+      <h2>Результат</h2>
+      <dl class="result-grid">
+        <div><dt>Верных ответов</dt><dd id="r-correct">—</dd></div>
+        <div><dt>Процентиль</dt><dd id="r-percentile">—</dd></div>
+        <div><dt>Оценка IQ</dt><dd id="r-iq">—</dd></div>
+      </dl>
+      <button id="restart" class="primary" type="button">Пройти заново</button>
+    </section>
+
+    <p id="error" class="error hidden" role="alert"></p>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>
