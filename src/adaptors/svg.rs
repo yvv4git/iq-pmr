@@ -1,4 +1,4 @@
-use crate::domain::{Cell, Fill, Shape};
+use crate::domain::{Cell, Fill, Shape, Size};
 use crate::ports::Renderer;
 
 const STROKE: &str = "#1f2937";
@@ -20,7 +20,7 @@ pub fn render_cell(cell: &Cell) -> String {
         }
     };
 
-    let radius = if cell.count >= 3 { 11 } else { 15 };
+    let radius = radius(cell.count, cell.size);
     let mut shapes = String::new();
     for (cx, cy) in positions(cell.count) {
         shapes.push_str(&shape_markup(
@@ -37,6 +37,22 @@ pub fn render_cell(cell: &Cell) -> String {
     format!(
         r#"<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="matrix cell">{shapes}</svg>"#
     )
+}
+
+fn radius(count: u8, size: Size) -> i32 {
+    let base = match count {
+        1 => 22,
+        2 => 16,
+        3 => 12,
+        _ => 13,
+    };
+    let factor = match size {
+        Size::Small => 50,
+        Size::Medium => 75,
+        Size::Large => 100,
+    };
+
+    (base * factor / 100).max(4)
 }
 
 fn positions(count: u8) -> Vec<(i32, i32)> {
@@ -93,11 +109,20 @@ fn shape_markup(shape: Shape, cx: i32, cy: i32, r: i32, rotation: u8, style: &st
         }
     };
 
+    // Orientation mark makes rotation observable for every shape, including
+    // symmetric ones such as a circle or square.
+    let mark = format!(
+        r#"<line x1="{cx}" y1="{}" x2="{cx}" y2="{}" stroke="{STROKE}" stroke-width="2"/>"#,
+        cy - r - 2,
+        cy - r - 8
+    );
+
+    let content = format!("{body}\n{mark}");
     if rotation == 0 {
-        format!(r#"<g>{body}</g>"#)
+        format!(r#"<g>{content}</g>"#)
     } else {
         let angle = rotation as i32 * 90;
-        format!(r#"<g transform="rotate({angle} {cx} {cy})">{body}</g>"#)
+        format!(r#"<g transform="rotate({angle} {cx} {cy})">{content}</g>"#)
     }
 }
 
@@ -112,6 +137,7 @@ mod tests {
             count: 2,
             rotation: 1,
             fill: Fill::Solid,
+            size: Size::Medium,
         };
 
         let svg = render_cell(&cell);
@@ -135,9 +161,49 @@ mod tests {
                 count: 4,
                 rotation: 0,
                 fill: Fill::Outline,
+                size: Size::Medium,
             });
             assert!(svg.contains("<svg"));
             assert!(svg.contains("</svg>"));
         }
+    }
+
+    #[test]
+    fn renders_each_size_with_distinct_radius() {
+        let mut radii = Vec::new();
+        for size in Size::ALL {
+            let svg = render_cell(&Cell {
+                shape: Shape::Circle,
+                count: 1,
+                rotation: 0,
+                fill: Fill::Outline,
+                size,
+            });
+            let start = svg.find(r#"r=""#).expect("radius") + 3;
+            let end = svg[start..].find('"').expect("radius end") + start;
+            radii.push(svg[start..end].to_string());
+        }
+
+        assert_eq!(radii.len(), 3);
+        assert_ne!(radii[0], radii[1]);
+        assert_ne!(radii[1], radii[2]);
+    }
+
+    #[test]
+    fn rotation_moves_orientation_mark() {
+        let base = Cell {
+            shape: Shape::Circle,
+            count: 1,
+            rotation: 0,
+            fill: Fill::Outline,
+            size: Size::Medium,
+        };
+        let rotated = Cell {
+            rotation: 1,
+            ..base
+        };
+
+        assert!(render_cell(&base).contains("<g>"));
+        assert!(render_cell(&rotated).contains("rotate(90 50 50)"));
     }
 }

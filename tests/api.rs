@@ -109,7 +109,7 @@ async fn full_session_flow() {
 
     let result = json(response).await;
     assert_eq!(result["correct"].as_u64().unwrap(), total as u64);
-    assert_eq!(result["iq"].as_u64().unwrap(), 135);
+    assert_eq!(result["iq"].as_u64().unwrap(), 150);
 }
 
 #[tokio::test]

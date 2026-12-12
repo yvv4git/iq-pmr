@@ -6,7 +6,7 @@ A self-hosted web service for taking a test based on Raven's Progressive Matrice
 
 ## What it is
 
-`iq-pmr` lets a person take a short matrix-reasoning test in the browser or from any
+`iq-pmr` lets a person take a 60-item matrix-reasoning test in the browser or from any
 HTTP client. The server presents a sequence of visual puzzles, accepts answers, and
 returns a result at the end. It is a single binary with no external services, no
 database, and no third-party assets.
@@ -28,13 +28,15 @@ database, and no third-party assets.
 - Developers who need a small, self-contained API for presenting matrix tasks.
 - Educators and researchers who want a local demo tool.
 
-The test is a demonstration tool: the tasks are original and the scoring is not
-clinically validated.
+The test follows the structure of Raven's Standard Progressive Matrices: 60 original
+items in five sets (A-E) of twelve, with 6 or 8 answer options and growing difficulty.
+It is not the official Raven's test, and the scoring is not clinically validated.
 
 ## Features
 
 - Browser interface and REST API.
-- 18 tasks in three sets of six with increasing difficulty.
+- 60 original items in five sets (A-E) of twelve with increasing difficulty.
+- 6 or 8 answer options per item, one correct and the rest plausible distractors.
 - Russian and English interface and API messages, switchable at runtime.
 - Result with correct-answer count, percentile, and IQ estimate.
 - Sessions are kept in memory.
@@ -88,7 +90,7 @@ Response:
 ```json
 {
   "session_id": "6f1c2a7e-2a3b-4c55-9e2f-1e2c3d4a5b6c",
-  "total": 18,
+  "total": 60,
   "answered": 0,
   "finished": false,
   "item": {
@@ -136,10 +138,10 @@ curl -s http://127.0.0.1:8080/api/sessions/{id}/result
 
 ```json
 {
-  "correct": 15,
-  "total": 18,
-  "percentile": 88,
-  "iq": 120
+  "correct": 52,
+  "total": 60,
+  "percentile": 89,
+  "iq": 129
 }
 ```
 

@@ -5,7 +5,7 @@ pub mod locale;
 pub mod score;
 pub mod session;
 
-pub use cell::{Cell, Fill, Shape};
+pub use cell::{Cell, Fill, Shape, Size};
 pub use error::SessionError;
 pub use item::Item;
 pub use locale::Locale;

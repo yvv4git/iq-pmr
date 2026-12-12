@@ -5,6 +5,8 @@ const els = {
   matrix: document.getElementById("matrix"),
   options: document.getElementById("options"),
   progress: document.getElementById("progress"),
+  progressTrack: document.getElementById("progress-track"),
+  progressFill: document.getElementById("progress-fill"),
   hint: document.getElementById("score-hint"),
   error: document.getElementById("error"),
   correct: document.getElementById("r-correct"),
@@ -131,6 +133,7 @@ function renderItem(item) {
   });
 
   els.options.innerHTML = "";
+  els.options.dataset.count = String(item.options.length);
   item.options.forEach((svg, index) => {
     const button = document.createElement("button");
     button.type = "button";
@@ -144,11 +147,20 @@ function renderItem(item) {
 function renderSession(view) {
   currentView = view;
   session = { id: view.session_id, total: view.total };
+
+  const completed = view.answered;
+  const total = view.total;
+  const percent = total === 0 ? 0 : Math.round((completed / total) * 100);
+
   els.progress.textContent = t("game.progress", {
-    answered: view.answered + 1,
-    total: view.total,
+    answered: Math.min(completed + 1, total),
+    total,
   });
-  els.hint.textContent = "";
+  els.hint.textContent = t("game.passed", { answered: completed, total });
+  els.progressFill.style.width = `${percent}%`;
+  els.progressTrack.setAttribute("aria-valuenow", String(completed));
+  els.progressTrack.setAttribute("aria-valuemax", String(total));
+  els.progressTrack.setAttribute("aria-valuetext", t("game.passed", { answered: completed, total }));
 
   if (view.finished) {
     loadResult();
