@@ -1,9 +1,9 @@
 use std::fs;
 
-use iq_pmr::adaptors::bank::JsonBank;
-use iq_pmr::ports::Bank;
+use crate::adaptors::bank::JsonBank;
+use crate::ports::Bank;
 
-fn main() -> Result<(), Box<dyn std::error::Error>> {
+pub fn run() -> Result<(), Box<dyn std::error::Error>> {
     let bank = JsonBank::generate();
     let json = bank.to_json();
 

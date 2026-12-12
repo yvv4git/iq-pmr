@@ -56,7 +56,7 @@ PMR_BIND_ADDR=0.0.0.0:3000 RUST_LOG=debug cargo run
 `src/adaptors/bank.rs` перегенерируйте файл:
 
 ```sh
-cargo run --bin gen-bank
+cargo run -- gen-bank
 ```
 
 Тест `adaptors::bank::tests::embedded_matches_generator` падает, если файл разошёлся с генератором.

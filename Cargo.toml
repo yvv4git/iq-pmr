@@ -3,7 +3,8 @@ name = "iq-pmr"
 version = "0.1.0"
 edition = "2021"
 description = "Web server for Raven's progressive matrices test"
-license = "MIT"
+license = "Apache-2.0"
+default-run = "iq-pmr"
 
 [dependencies]
 axum = "0.7"

@@ -43,7 +43,7 @@ check:
 	cargo check
 
 gen-bank:
-	cargo run --bin gen-bank
+	cargo run -- gen-bank
 
 clean:
 	cargo clean
