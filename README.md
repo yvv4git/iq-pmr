@@ -1,107 +1,89 @@
 # iq-pmr
 
-Web-сервер тестирования по прогрессивным матрицам Равена на Rust (`axum` + `tokio`).
+![iq-pmr](./assets/label.png)
 
-Сервер отдаёт задания, принимает ответы и считает результат. Задания строятся процедурно по правилам прогрессии и
-фиксируются в `assets/bank.json`: файл встраивается в бинарник через `include_str!`, поэтому внешние сервисы и БД не
-нужны. Ячейки матрицы рендерятся в `SVG` на лету.
+A self-hosted web service for taking a test based on Raven's Progressive Matrices.
 
-## Возможности
+## What it is
 
-- REST API: создание сессии, выдача заданий по одному, приём ответов, итоговый результат.
-- Банк из 18 заданий (3 набора по 6) с растущей сложностью.
-- Встроенный браузерный интерфейс.
-- Интерфейс и сообщения API на русском и английском с переключением языка.
-- Результат: число верных ответов, процентиль и оценка IQ.
-- Сессии хранятся в памяти процесса.
+`iq-pmr` lets a person take a short matrix-reasoning test in the browser or from any
+HTTP client. The server presents a sequence of visual puzzles, accepts answers, and
+returns a result at the end. It is a single binary with no external services, no
+database, and no third-party assets.
 
-## Структура
+## Problem it solves
 
-Код разложен по слоям (ports & adapters / DDD):
+- It gives you a ready-to-run Raven-style test without building a client or hosting
+  infrastructure.
+- It removes the need for an external task bank, database, or image pipeline: tasks
+  are generated deterministically and served as SVG.
+- It lets the same test be taken interactively in a browser or programmatically
+  through a REST API.
+- It reports the outcome in a form people expect: number of correct answers,
+  percentile, and an IQ estimate.
 
-```text
-src/cmd/                  вход: запуск приложения
-src/application/          composition root и оркестрация use-case
-src/domain/               сущности и value objects без зависимостей на слои
-src/ports/                трейты-контракты (Bank, SessionRepository, Renderer, Translator)
-src/core/                 бизнес-логика: скоринг и правила сессии
-src/adaptors/             реализации портов: JSON-банк, память, SVG, i18n, HTTP
-src/config/               конфигурация из окружения
-src/infra/                инициализация инфраструктуры (логирование)
-```
+## Who it is for
 
-Строки интерфейса и сообщений API лежат в `assets/locales/{ru,en}.toml` и встраиваются в бинарник.
+- Anyone who wants to try a Raven-style test online.
+- Developers who need a small, self-contained API for presenting matrix tasks.
+- Educators and researchers who want a local demo tool.
 
-## Запуск
+The test is a demonstration tool: the tasks are original and the scoring is not
+clinically validated.
+
+## Features
+
+- Browser interface and REST API.
+- 18 tasks in three sets of six with increasing difficulty.
+- Russian and English interface and API messages, switchable at runtime.
+- Result with correct-answer count, percentile, and IQ estimate.
+- Sessions are kept in memory.
+
+## Run
 
 ```sh
 cargo run
 ```
 
-По умолчанию сервер слушает `127.0.0.1:8080`. Откройте <http://127.0.0.1:8080/> в браузере.
+By default the server listens on `127.0.0.1:8080`. Open <http://127.0.0.1:8080/> in a
+browser.
 
-Переменные окружения:
+Configuration through environment variables:
 
-| Переменная      | По умолчанию    | Назначение                  |
-| --------------- | --------------- | --------------------------- |
-| `PMR_BIND_ADDR` | `127.0.0.1:8080` | Адрес и порт прослушивания  |
-| `RUST_LOG`      | `info`          | Уровень логирования `tracing` |
+- `PMR_BIND_ADDR` - listen address and port (default `127.0.0.1:8080`).
+- `RUST_LOG` - `tracing` log level (default `info`).
 
-Пример:
+Example:
 
 ```sh
 PMR_BIND_ADDR=0.0.0.0:3000 RUST_LOG=debug cargo run
 ```
 
-## Перегенерация банка заданий
-
-`assets/bank.json` — источник истины, согласованный с генератором. После изменения правил в
-`src/adaptors/bank.rs` перегенерируйте файл:
-
-```sh
-cargo run -- gen-bank
-```
-
-Тест `adaptors::bank::tests::embedded_matches_generator` падает, если файл разошёлся с генератором.
-
-## Локализация
-
-Поддерживаются языки `ru` (по умолчанию) и `en`.
-Язык выбирается по приоритету: `?lang=`, cookie `pmr_lang`, заголовок `Accept-Language`, иначе `ru`.
-Кнопки `RU` и `EN` переключают интерфейс и сохраняют выбор в cookie.
-Сообщения об ошибках API локализуются по той же локали.
-
-Добавление языка:
-
-1. Создать `assets/locales/xx.toml` с теми же ключами, что в `ru.toml`.
-2. Добавить вариант в `Locale` и код в `Locale::code` / `Locale::from_code` (`src/domain/locale.rs`).
-3. Добавить код в список `SUPPORTED` в `src/adaptors/http/assets/app.js`.
-
 ## API
 
 ### `GET /health`
 
-Проверка живости. Ответ `200 OK`.
+Liveness check. Returns `200 OK`.
 
 ### `GET /api/i18n/{lang}`
 
-Возвращает словарь языка в виде плоского JSON (`{"ключ": "текст"}`).
+Returns the language dictionary as flat JSON (`{"key": "text"}`).
 
 ```sh
 curl -s http://127.0.0.1:8080/api/i18n/en
 ```
 
-Неизвестный язык откатывается на `ru`.
+An unknown language falls back to `ru`.
 
 ### `POST /api/sessions`
 
-Создаёт сессию и возвращает первое задание.
+Creates a session and returns the first task.
 
 ```sh
 curl -s -X POST http://127.0.0.1:8080/api/sessions
 ```
 
-Ответ:
+Response:
 
 ```json
 {
@@ -119,11 +101,12 @@ curl -s -X POST http://127.0.0.1:8080/api/sessions
 }
 ```
 
-`matrix` содержит 9 элементов; `null` — пропущенная ячейка (`missing`). `options` — варианты ответа в виде `SVG`.
+`matrix` contains 9 elements; `null` is the missing cell (`missing`). `options` are
+answer choices rendered as `SVG`.
 
 ### `GET /api/sessions/{id}`
 
-Возвращает прогресс и текущее задание.
+Returns progress and the current task.
 
 ```sh
 curl -s http://127.0.0.1:8080/api/sessions/{id}
@@ -131,7 +114,7 @@ curl -s http://127.0.0.1:8080/api/sessions/{id}
 
 ### `POST /api/sessions/{id}/answers`
 
-Принимает ответ на текущее задание и возвращает следующий шаг.
+Accepts an answer to the current task and returns the next step.
 
 ```sh
 curl -s -X POST http://127.0.0.1:8080/api/sessions/{id}/answers \
@@ -139,12 +122,13 @@ curl -s -X POST http://127.0.0.1:8080/api/sessions/{id}/answers \
   -d '{"number": 1, "option": 2}'
 ```
 
-Ответ — та же структура, что у сессии: `finished: true` и `item: null` после последнего задания.
-Номер задания должен совпадать с текущим, иначе `400 Bad Request`.
+The response has the same shape as the session: `finished: true` and `item: null`
+after the last task. The task number must match the current one, otherwise the server
+returns `400 Bad Request`.
 
 ### `GET /api/sessions/{id}/result`
 
-Возвращает итог завершённой сессии.
+Returns the result of a finished session.
 
 ```sh
 curl -s http://127.0.0.1:8080/api/sessions/{id}/result
@@ -159,23 +143,33 @@ curl -s http://127.0.0.1:8080/api/sessions/{id}/result
 }
 ```
 
-До завершения сессии ручка отвечает `409 Conflict`.
+Before the session is finished the endpoint returns `409 Conflict`.
 
-## Ошибки
+## Errors
 
-Ошибки API приходят в JSON:
+API errors are returned as JSON:
 
 ```json
-{ "error": "Сессия не найдена" }
+{ "error": "Session not found" }
 ```
 
-Текст ошибки зависит от выбранного языка (см. раздел «Локализация»).
-Коды: `400` — некорректный запрос, `404` — сессия не найдена, `409` — конфликт состояния.
+The error text follows the selected language. Status codes: `400` - bad request,
+`404` - session not found, `409` - state conflict.
 
-## Проверки
+## Checks
 
 ```sh
 cargo fmt --check
 cargo clippy --all-targets -- -D warnings
 cargo test
 ```
+
+<p align="center">
+  <a href="https://tonviewer.com/UQCcbp-mue-7HTjDNQ_ZrKtg-tUxIFu817APmItjXasiBGP3">
+    <img src="https://img.shields.io/badge/Buy%20me%20a%20TON-0098EA?style=for-the-badge">
+  </a>
+</p>
+
+<p align="center">
+  If this tool helps you, consider buying me a coffee! ☕
+</p>
