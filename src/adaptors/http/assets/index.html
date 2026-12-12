@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Прогрессивные матрицы Равена</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="header">
+      <div class="lang-switch" role="group" data-i18n-aria="language.label">
+        <button type="button" class="lang" data-lang="ru">RU</button>
+        <button type="button" class="lang" data-lang="en">EN</button>
+      </div>
+      <h1 data-i18n="app.title">Прогрессивные матрицы Равена</h1>
+      <p class="subtitle" data-i18n="app.subtitle">Выберите вариант, который логически завершает матрицу 3×3.</p>
+    </header>
+
+    <section id="intro" class="panel">
+      <p data-i18n="intro.text">Тест состоит из заданий с растущей сложностью. Отвечайте по одному заданию за раз.</p>
+      <button id="start" class="primary" type="button" data-i18n="intro.start">Начать тест</button>
+    </section>
+
+    <section id="game" class="panel hidden" aria-live="polite">
+      <div class="meta">
+        <span id="progress">Задание 1</span>
+        <span id="score-hint" class="muted"></span>
+      </div>
+
+      <div
+        id="progress-track"
+        class="progress-track"
+        role="progressbar"
+        aria-valuemin="0"
+        aria-valuemax="100"
+        aria-valuenow="0"
+        data-i18n-aria="game.progress_label"
+      >
+        <span id="progress-fill" class="progress-fill"></span>
+      </div>
+
+      <div id="matrix" class="matrix" aria-label="Матрица" data-i18n-aria="game.matrix_label"></div>
+
+      <div id="options" class="options" aria-label="Варианты ответа" data-i18n-aria="game.options_label"></div>
+    </section>
+
+    <section id="result" class="panel hidden" aria-live="polite">
+      <h2 data-i18n="result.title">Результат</h2>
+      <dl class="result-grid">
+        <div><dt data-i18n="result.correct">Верных ответов</dt><dd id="r-correct">—</dd></div>
+        <div><dt data-i18n="result.percentile">Процентиль</dt><dd id="r-percentile">—</dd></div>
+        <div><dt data-i18n="result.iq">Оценка IQ</dt><dd id="r-iq">—</dd></div>
+      </dl>
+      <button id="restart" class="primary" type="button" data-i18n="result.restart">Пройти заново</button>
+    </section>
+
+    <p id="error" class="error hidden" role="alert"></p>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>

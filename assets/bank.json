@@ -1,0 +1,7469 @@
+{
+  "version": 2,
+  "items": [
+    {
+      "id": "spm-A-01",
+      "number": 1,
+      "set": 1,
+      "matrix": [
+        {
+          "shape": "circle",
+          "count": 3,
+          "rotation": 2,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "square",
+          "count": 3,
+          "rotation": 2,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "triangle",
+          "count": 3,
+          "rotation": 2,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "circle",
+          "count": 3,
+          "rotation": 2,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "square",
+          "count": 3,
+          "rotation": 2,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "triangle",
+          "count": 3,
+          "rotation": 2,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "circle",
+          "count": 3,
+          "rotation": 2,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "square",
+          "count": 3,
+          "rotation": 2,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "triangle",
+          "count": 3,
+          "rotation": 2,
+          "fill": "solid",
+          "size": "large"
+        }
+      ],
+      "missing": 8,
+      "options": [
+        {
+          "shape": "circle",
+          "count": 3,
+          "rotation": 2,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "triangle",
+          "count": 3,
+          "rotation": 2,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "triangle",
+          "count": 1,
+          "rotation": 2,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "triangle",
+          "count": 3,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "triangle",
+          "count": 3,
+          "rotation": 2,
+          "fill": "outline",
+          "size": "large"
+        },
+        {
+          "shape": "square",
+          "count": 3,
+          "rotation": 2,
+          "fill": "solid",
+          "size": "large"
+        }
+      ],
+      "correct": 1
+    },
+    {
+      "id": "spm-A-02",
+      "number": 2,
+      "set": 1,
+      "matrix": [
+        {
+          "shape": "square",
+          "count": 4,
+          "rotation": 3,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "square",
+          "count": 1,
+          "rotation": 3,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "square",
+          "count": 2,
+          "rotation": 3,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "square",
+          "count": 4,
+          "rotation": 3,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "square",
+          "count": 1,
+          "rotation": 3,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "square",
+          "count": 2,
+          "rotation": 3,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "square",
+          "count": 4,
+          "rotation": 3,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "square",
+          "count": 1,
+          "rotation": 3,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "square",
+          "count": 2,
+          "rotation": 3,
+          "fill": "dashed",
+          "size": "small"
+        }
+      ],
+      "missing": 8,
+      "options": [
+        {
+          "shape": "square",
+          "count": 1,
+          "rotation": 3,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "circle",
+          "count": 2,
+          "rotation": 3,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "square",
+          "count": 2,
+          "rotation": 3,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "square",
+          "count": 2,
+          "rotation": 0,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "square",
+          "count": 2,
+          "rotation": 3,
+          "fill": "outline",
+          "size": "small"
+        },
+        {
+          "shape": "triangle",
+          "count": 2,
+          "rotation": 3,
+          "fill": "dashed",
+          "size": "small"
+        }
+      ],
+      "correct": 2
+    },
+    {
+      "id": "spm-A-03",
+      "number": 3,
+      "set": 1,
+      "matrix": [
+        {
+          "shape": "triangle",
+          "count": 1,
+          "rotation": 0,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "triangle",
+          "count": 1,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "triangle",
+          "count": 1,
+          "rotation": 0,
+          "fill": "dashed",
+          "size": "medium"
+        },
+        {
+          "shape": "triangle",
+          "count": 1,
+          "rotation": 0,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "triangle",
+          "count": 1,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "triangle",
+          "count": 1,
+          "rotation": 0,
+          "fill": "dashed",
+          "size": "medium"
+        },
+        {
+          "shape": "triangle",
+          "count": 1,
+          "rotation": 0,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "triangle",
+          "count": 1,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "triangle",
+          "count": 1,
+          "rotation": 0,
+          "fill": "dashed",
+          "size": "medium"
+        }
+      ],
+      "missing": 8,
+      "options": [
+        {
+          "shape": "triangle",
+          "count": 1,
+          "rotation": 1,
+          "fill": "dashed",
+          "size": "medium"
+        },
+        {
+          "shape": "circle",
+          "count": 1,
+          "rotation": 0,
+          "fill": "dashed",
+          "size": "medium"
+        },
+        {
+          "shape": "triangle",
+          "count": 2,
+          "rotation": 0,
+          "fill": "dashed",
+          "size": "medium"
+        },
+        {
+          "shape": "triangle",
+          "count": 1,
+          "rotation": 0,
+          "fill": "dashed",
+          "size": "medium"
+        },
+        {
+          "shape": "triangle",
+          "count": 1,
+          "rotation": 0,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "square",
+          "count": 1,
+          "rotation": 0,
+          "fill": "dashed",
+          "size": "medium"
+        }
+      ],
+      "correct": 3
+    },
+    {
+      "id": "spm-A-04",
+      "number": 4,
+      "set": 1,
+      "matrix": [
+        {
+          "shape": "diamond",
+          "count": 2,
+          "rotation": 1,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "diamond",
+          "count": 2,
+          "rotation": 2,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "diamond",
+          "count": 2,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "diamond",
+          "count": 2,
+          "rotation": 1,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "diamond",
+          "count": 2,
+          "rotation": 2,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "diamond",
+          "count": 2,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "diamond",
+          "count": 2,
+          "rotation": 1,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "diamond",
+          "count": 2,
+          "rotation": 2,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "diamond",
+          "count": 2,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "large"
+        }
+      ],
+      "missing": 8,
+      "options": [
+        {
+          "shape": "diamond",
+          "count": 2,
+          "rotation": 3,
+          "fill": "outline",
+          "size": "large"
+        },
+        {
+          "shape": "circle",
+          "count": 2,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "diamond",
+          "count": 1,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "diamond",
+          "count": 2,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "diamond",
+          "count": 2,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "square",
+          "count": 2,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "large"
+        }
+      ],
+      "correct": 4
+    },
+    {
+      "id": "spm-A-05",
+      "number": 5,
+      "set": 1,
+      "matrix": [
+        {
+          "shape": "hexagon",
+          "count": 3,
+          "rotation": 2,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "hexagon",
+          "count": 3,
+          "rotation": 2,
+          "fill": "dashed",
+          "size": "medium"
+        },
+        {
+          "shape": "hexagon",
+          "count": 3,
+          "rotation": 2,
+          "fill": "dashed",
+          "size": "large"
+        },
+        {
+          "shape": "hexagon",
+          "count": 3,
+          "rotation": 2,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "hexagon",
+          "count": 3,
+          "rotation": 2,
+          "fill": "dashed",
+          "size": "medium"
+        },
+        {
+          "shape": "hexagon",
+          "count": 3,
+          "rotation": 2,
+          "fill": "dashed",
+          "size": "large"
+        },
+        {
+          "shape": "hexagon",
+          "count": 3,
+          "rotation": 2,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "hexagon",
+          "count": 3,
+          "rotation": 2,
+          "fill": "dashed",
+          "size": "medium"
+        },
+        {
+          "shape": "hexagon",
+          "count": 3,
+          "rotation": 2,
+          "fill": "dashed",
+          "size": "large"
+        }
+      ],
+      "missing": 8,
+      "options": [
+        {
+          "shape": "square",
+          "count": 3,
+          "rotation": 2,
+          "fill": "dashed",
+          "size": "large"
+        },
+        {
+          "shape": "circle",
+          "count": 3,
+          "rotation": 2,
+          "fill": "dashed",
+          "size": "large"
+        },
+        {
+          "shape": "hexagon",
+          "count": 1,
+          "rotation": 2,
+          "fill": "dashed",
+          "size": "large"
+        },
+        {
+          "shape": "hexagon",
+          "count": 3,
+          "rotation": 0,
+          "fill": "dashed",
+          "size": "large"
+        },
+        {
+          "shape": "hexagon",
+          "count": 3,
+          "rotation": 2,
+          "fill": "outline",
+          "size": "large"
+        },
+        {
+          "shape": "hexagon",
+          "count": 3,
+          "rotation": 2,
+          "fill": "dashed",
+          "size": "large"
+        }
+      ],
+      "correct": 5
+    },
+    {
+      "id": "spm-A-06",
+      "number": 6,
+      "set": 1,
+      "matrix": [
+        {
+          "shape": "circle",
+          "count": 4,
+          "rotation": 3,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "circle",
+          "count": 4,
+          "rotation": 3,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "circle",
+          "count": 4,
+          "rotation": 3,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "square",
+          "count": 4,
+          "rotation": 3,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "square",
+          "count": 4,
+          "rotation": 3,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "square",
+          "count": 4,
+          "rotation": 3,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "triangle",
+          "count": 4,
+          "rotation": 3,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "triangle",
+          "count": 4,
+          "rotation": 3,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "triangle",
+          "count": 4,
+          "rotation": 3,
+          "fill": "outline",
+          "size": "medium"
+        }
+      ],
+      "missing": 8,
+      "options": [
+        {
+          "shape": "triangle",
+          "count": 4,
+          "rotation": 3,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "circle",
+          "count": 4,
+          "rotation": 3,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "triangle",
+          "count": 1,
+          "rotation": 3,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "triangle",
+          "count": 4,
+          "rotation": 0,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "triangle",
+          "count": 4,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "square",
+          "count": 4,
+          "rotation": 3,
+          "fill": "outline",
+          "size": "medium"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "spm-A-07",
+      "number": 7,
+      "set": 1,
+      "matrix": [
+        {
+          "shape": "square",
+          "count": 1,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "square",
+          "count": 1,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "square",
+          "count": 1,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "square",
+          "count": 2,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "square",
+          "count": 2,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "square",
+          "count": 2,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "square",
+          "count": 3,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "square",
+          "count": 3,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "square",
+          "count": 3,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "large"
+        }
+      ],
+      "missing": 8,
+      "options": [
+        {
+          "shape": "circle",
+          "count": 3,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "square",
+          "count": 3,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "square",
+          "count": 1,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "square",
+          "count": 3,
+          "rotation": 1,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "square",
+          "count": 3,
+          "rotation": 0,
+          "fill": "outline",
+          "size": "large"
+        },
+        {
+          "shape": "triangle",
+          "count": 3,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "large"
+        }
+      ],
+      "correct": 1
+    },
+    {
+      "id": "spm-A-08",
+      "number": 8,
+      "set": 1,
+      "matrix": [
+        {
+          "shape": "triangle",
+          "count": 2,
+          "rotation": 1,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "triangle",
+          "count": 2,
+          "rotation": 1,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "triangle",
+          "count": 2,
+          "rotation": 1,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "triangle",
+          "count": 2,
+          "rotation": 1,
+          "fill": "outline",
+          "size": "small"
+        },
+        {
+          "shape": "triangle",
+          "count": 2,
+          "rotation": 1,
+          "fill": "outline",
+          "size": "small"
+        },
+        {
+          "shape": "triangle",
+          "count": 2,
+          "rotation": 1,
+          "fill": "outline",
+          "size": "small"
+        },
+        {
+          "shape": "triangle",
+          "count": 2,
+          "rotation": 1,
+          "fill": "solid",
+          "size": "small"
+        },
+        {
+          "shape": "triangle",
+          "count": 2,
+          "rotation": 1,
+          "fill": "solid",
+          "size": "small"
+        },
+        {
+          "shape": "triangle",
+          "count": 2,
+          "rotation": 1,
+          "fill": "solid",
+          "size": "small"
+        }
+      ],
+      "missing": 8,
+      "options": [
+        {
+          "shape": "triangle",
+          "count": 1,
+          "rotation": 1,
+          "fill": "solid",
+          "size": "small"
+        },
+        {
+          "shape": "circle",
+          "count": 2,
+          "rotation": 1,
+          "fill": "solid",
+          "size": "small"
+        },
+        {
+          "shape": "triangle",
+          "count": 2,
+          "rotation": 1,
+          "fill": "solid",
+          "size": "small"
+        },
+        {
+          "shape": "triangle",
+          "count": 2,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "small"
+        },
+        {
+          "shape": "triangle",
+          "count": 2,
+          "rotation": 1,
+          "fill": "outline",
+          "size": "small"
+        },
+        {
+          "shape": "square",
+          "count": 2,
+          "rotation": 1,
+          "fill": "solid",
+          "size": "small"
+        }
+      ],
+      "correct": 2
+    },
+    {
+      "id": "spm-A-09",
+      "number": 9,
+      "set": 1,
+      "matrix": [
+        {
+          "shape": "diamond",
+          "count": 3,
+          "rotation": 2,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "diamond",
+          "count": 3,
+          "rotation": 2,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "diamond",
+          "count": 3,
+          "rotation": 2,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "diamond",
+          "count": 3,
+          "rotation": 3,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "diamond",
+          "count": 3,
+          "rotation": 3,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "diamond",
+          "count": 3,
+          "rotation": 3,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "diamond",
+          "count": 3,
+          "rotation": 0,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "diamond",
+          "count": 3,
+          "rotation": 0,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "diamond",
+          "count": 3,
+          "rotation": 0,
+          "fill": "outline",
+          "size": "medium"
+        }
+      ],
+      "missing": 8,
+      "options": [
+        {
+          "shape": "diamond",
+          "count": 3,
+          "rotation": 1,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "circle",
+          "count": 3,
+          "rotation": 0,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "diamond",
+          "count": 1,
+          "rotation": 0,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "diamond",
+          "count": 3,
+          "rotation": 0,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "diamond",
+          "count": 3,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "square",
+          "count": 3,
+          "rotation": 0,
+          "fill": "outline",
+          "size": "medium"
+        }
+      ],
+      "correct": 3
+    },
+    {
+      "id": "spm-A-10",
+      "number": 10,
+      "set": 1,
+      "matrix": [
+        {
+          "shape": "hexagon",
+          "count": 4,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "hexagon",
+          "count": 4,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "hexagon",
+          "count": 4,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "hexagon",
+          "count": 4,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "small"
+        },
+        {
+          "shape": "hexagon",
+          "count": 4,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "small"
+        },
+        {
+          "shape": "hexagon",
+          "count": 4,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "small"
+        },
+        {
+          "shape": "hexagon",
+          "count": 4,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "hexagon",
+          "count": 4,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "hexagon",
+          "count": 4,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "medium"
+        }
+      ],
+      "missing": 8,
+      "options": [
+        {
+          "shape": "hexagon",
+          "count": 4,
+          "rotation": 3,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "circle",
+          "count": 4,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "hexagon",
+          "count": 1,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "hexagon",
+          "count": 4,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "hexagon",
+          "count": 4,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "square",
+          "count": 4,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "medium"
+        }
+      ],
+      "correct": 4
+    },
+    {
+      "id": "spm-A-11",
+      "number": 11,
+      "set": 1,
+      "matrix": [
+        {
+          "shape": "circle",
+          "count": 1,
+          "rotation": 0,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "square",
+          "count": 1,
+          "rotation": 0,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "triangle",
+          "count": 1,
+          "rotation": 0,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "square",
+          "count": 1,
+          "rotation": 0,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "triangle",
+          "count": 1,
+          "rotation": 0,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "diamond",
+          "count": 1,
+          "rotation": 0,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "triangle",
+          "count": 1,
+          "rotation": 0,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "diamond",
+          "count": 1,
+          "rotation": 0,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "hexagon",
+          "count": 1,
+          "rotation": 0,
+          "fill": "dashed",
+          "size": "small"
+        }
+      ],
+      "missing": 8,
+      "options": [
+        {
+          "shape": "square",
+          "count": 1,
+          "rotation": 0,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "circle",
+          "count": 1,
+          "rotation": 0,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "hexagon",
+          "count": 2,
+          "rotation": 0,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "hexagon",
+          "count": 1,
+          "rotation": 1,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "hexagon",
+          "count": 1,
+          "rotation": 0,
+          "fill": "outline",
+          "size": "small"
+        },
+        {
+          "shape": "hexagon",
+          "count": 1,
+          "rotation": 0,
+          "fill": "dashed",
+          "size": "small"
+        }
+      ],
+      "correct": 5
+    },
+    {
+      "id": "spm-A-12",
+      "number": 12,
+      "set": 1,
+      "matrix": [
+        {
+          "shape": "square",
+          "count": 2,
+          "rotation": 1,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "square",
+          "count": 3,
+          "rotation": 1,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "square",
+          "count": 4,
+          "rotation": 1,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "square",
+          "count": 3,
+          "rotation": 1,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "square",
+          "count": 4,
+          "rotation": 1,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "square",
+          "count": 1,
+          "rotation": 1,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "square",
+          "count": 4,
+          "rotation": 1,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "square",
+          "count": 1,
+          "rotation": 1,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "square",
+          "count": 2,
+          "rotation": 1,
+          "fill": "outline",
+          "size": "medium"
+        }
+      ],
+      "missing": 8,
+      "options": [
+        {
+          "shape": "square",
+          "count": 2,
+          "rotation": 1,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "circle",
+          "count": 2,
+          "rotation": 1,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "square",
+          "count": 1,
+          "rotation": 1,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "square",
+          "count": 2,
+          "rotation": 0,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "square",
+          "count": 2,
+          "rotation": 1,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "triangle",
+          "count": 2,
+          "rotation": 1,
+          "fill": "outline",
+          "size": "medium"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "spm-B-01",
+      "number": 13,
+      "set": 2,
+      "matrix": [
+        {
+          "shape": "diamond",
+          "count": 2,
+          "rotation": 1,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "hexagon",
+          "count": 2,
+          "rotation": 1,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "circle",
+          "count": 2,
+          "rotation": 1,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "diamond",
+          "count": 3,
+          "rotation": 1,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "hexagon",
+          "count": 3,
+          "rotation": 1,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "circle",
+          "count": 3,
+          "rotation": 1,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "diamond",
+          "count": 4,
+          "rotation": 1,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "hexagon",
+          "count": 4,
+          "rotation": 1,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "circle",
+          "count": 4,
+          "rotation": 1,
+          "fill": "solid",
+          "size": "large"
+        }
+      ],
+      "missing": 8,
+      "options": [
+        {
+          "shape": "square",
+          "count": 4,
+          "rotation": 1,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "circle",
+          "count": 4,
+          "rotation": 1,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "circle",
+          "count": 1,
+          "rotation": 1,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "circle",
+          "count": 4,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "circle",
+          "count": 4,
+          "rotation": 1,
+          "fill": "outline",
+          "size": "large"
+        },
+        {
+          "shape": "triangle",
+          "count": 4,
+          "rotation": 1,
+          "fill": "solid",
+          "size": "large"
+        }
+      ],
+      "correct": 1
+    },
+    {
+      "id": "spm-B-02",
+      "number": 14,
+      "set": 2,
+      "matrix": [
+        {
+          "shape": "hexagon",
+          "count": 3,
+          "rotation": 2,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "circle",
+          "count": 3,
+          "rotation": 2,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "square",
+          "count": 3,
+          "rotation": 2,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "hexagon",
+          "count": 3,
+          "rotation": 2,
+          "fill": "outline",
+          "size": "small"
+        },
+        {
+          "shape": "circle",
+          "count": 3,
+          "rotation": 2,
+          "fill": "outline",
+          "size": "small"
+        },
+        {
+          "shape": "square",
+          "count": 3,
+          "rotation": 2,
+          "fill": "outline",
+          "size": "small"
+        },
+        {
+          "shape": "hexagon",
+          "count": 3,
+          "rotation": 2,
+          "fill": "solid",
+          "size": "small"
+        },
+        {
+          "shape": "circle",
+          "count": 3,
+          "rotation": 2,
+          "fill": "solid",
+          "size": "small"
+        },
+        {
+          "shape": "square",
+          "count": 3,
+          "rotation": 2,
+          "fill": "solid",
+          "size": "small"
+        }
+      ],
+      "missing": 8,
+      "options": [
+        {
+          "shape": "square",
+          "count": 1,
+          "rotation": 2,
+          "fill": "solid",
+          "size": "small"
+        },
+        {
+          "shape": "circle",
+          "count": 3,
+          "rotation": 2,
+          "fill": "solid",
+          "size": "small"
+        },
+        {
+          "shape": "square",
+          "count": 3,
+          "rotation": 2,
+          "fill": "solid",
+          "size": "small"
+        },
+        {
+          "shape": "square",
+          "count": 3,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "small"
+        },
+        {
+          "shape": "square",
+          "count": 3,
+          "rotation": 2,
+          "fill": "outline",
+          "size": "small"
+        },
+        {
+          "shape": "triangle",
+          "count": 3,
+          "rotation": 2,
+          "fill": "solid",
+          "size": "small"
+        }
+      ],
+      "correct": 2
+    },
+    {
+      "id": "spm-B-03",
+      "number": 15,
+      "set": 2,
+      "matrix": [
+        {
+          "shape": "circle",
+          "count": 4,
+          "rotation": 3,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "square",
+          "count": 4,
+          "rotation": 3,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "triangle",
+          "count": 4,
+          "rotation": 3,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "circle",
+          "count": 4,
+          "rotation": 0,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "square",
+          "count": 4,
+          "rotation": 0,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "triangle",
+          "count": 4,
+          "rotation": 0,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "circle",
+          "count": 4,
+          "rotation": 1,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "square",
+          "count": 4,
+          "rotation": 1,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "triangle",
+          "count": 4,
+          "rotation": 1,
+          "fill": "outline",
+          "size": "medium"
+        }
+      ],
+      "missing": 8,
+      "options": [
+        {
+          "shape": "triangle",
+          "count": 4,
+          "rotation": 0,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "circle",
+          "count": 4,
+          "rotation": 1,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "triangle",
+          "count": 1,
+          "rotation": 1,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "triangle",
+          "count": 4,
+          "rotation": 1,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "triangle",
+          "count": 4,
+          "rotation": 1,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "square",
+          "count": 4,
+          "rotation": 1,
+          "fill": "outline",
+          "size": "medium"
+        }
+      ],
+      "correct": 3
+    },
+    {
+      "id": "spm-B-04",
+      "number": 16,
+      "set": 2,
+      "matrix": [
+        {
+          "shape": "square",
+          "count": 1,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "triangle",
+          "count": 1,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "diamond",
+          "count": 1,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "square",
+          "count": 1,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "small"
+        },
+        {
+          "shape": "triangle",
+          "count": 1,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "small"
+        },
+        {
+          "shape": "diamond",
+          "count": 1,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "small"
+        },
+        {
+          "shape": "square",
+          "count": 1,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "triangle",
+          "count": 1,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "diamond",
+          "count": 1,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "medium"
+        }
+      ],
+      "missing": 8,
+      "options": [
+        {
+          "shape": "diamond",
+          "count": 1,
+          "rotation": 0,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "circle",
+          "count": 1,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "diamond",
+          "count": 2,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "diamond",
+          "count": 1,
+          "rotation": 1,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "diamond",
+          "count": 1,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "square",
+          "count": 1,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "medium"
+        }
+      ],
+      "correct": 4
+    },
+    {
+      "id": "spm-B-05",
+      "number": 17,
+      "set": 2,
+      "matrix": [
+        {
+          "shape": "triangle",
+          "count": 2,
+          "rotation": 1,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "triangle",
+          "count": 3,
+          "rotation": 1,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "triangle",
+          "count": 4,
+          "rotation": 1,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "triangle",
+          "count": 2,
+          "rotation": 1,
+          "fill": "outline",
+          "size": "small"
+        },
+        {
+          "shape": "triangle",
+          "count": 3,
+          "rotation": 1,
+          "fill": "outline",
+          "size": "small"
+        },
+        {
+          "shape": "triangle",
+          "count": 4,
+          "rotation": 1,
+          "fill": "outline",
+          "size": "small"
+        },
+        {
+          "shape": "triangle",
+          "count": 2,
+          "rotation": 1,
+          "fill": "solid",
+          "size": "small"
+        },
+        {
+          "shape": "triangle",
+          "count": 3,
+          "rotation": 1,
+          "fill": "solid",
+          "size": "small"
+        },
+        {
+          "shape": "triangle",
+          "count": 4,
+          "rotation": 1,
+          "fill": "solid",
+          "size": "small"
+        }
+      ],
+      "missing": 8,
+      "options": [
+        {
+          "shape": "square",
+          "count": 4,
+          "rotation": 1,
+          "fill": "solid",
+          "size": "small"
+        },
+        {
+          "shape": "circle",
+          "count": 4,
+          "rotation": 1,
+          "fill": "solid",
+          "size": "small"
+        },
+        {
+          "shape": "triangle",
+          "count": 1,
+          "rotation": 1,
+          "fill": "solid",
+          "size": "small"
+        },
+        {
+          "shape": "triangle",
+          "count": 4,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "small"
+        },
+        {
+          "shape": "triangle",
+          "count": 4,
+          "rotation": 1,
+          "fill": "outline",
+          "size": "small"
+        },
+        {
+          "shape": "triangle",
+          "count": 4,
+          "rotation": 1,
+          "fill": "solid",
+          "size": "small"
+        }
+      ],
+      "correct": 5
+    },
+    {
+      "id": "spm-B-06",
+      "number": 18,
+      "set": 2,
+      "matrix": [
+        {
+          "shape": "diamond",
+          "count": 3,
+          "rotation": 2,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "diamond",
+          "count": 4,
+          "rotation": 2,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "diamond",
+          "count": 1,
+          "rotation": 2,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "diamond",
+          "count": 3,
+          "rotation": 3,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "diamond",
+          "count": 4,
+          "rotation": 3,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "diamond",
+          "count": 1,
+          "rotation": 3,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "diamond",
+          "count": 3,
+          "rotation": 0,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "diamond",
+          "count": 4,
+          "rotation": 0,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "diamond",
+          "count": 1,
+          "rotation": 0,
+          "fill": "outline",
+          "size": "medium"
+        }
+      ],
+      "missing": 8,
+      "options": [
+        {
+          "shape": "diamond",
+          "count": 1,
+          "rotation": 0,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "circle",
+          "count": 1,
+          "rotation": 0,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "diamond",
+          "count": 2,
+          "rotation": 0,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "diamond",
+          "count": 1,
+          "rotation": 1,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "diamond",
+          "count": 1,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "square",
+          "count": 1,
+          "rotation": 0,
+          "fill": "outline",
+          "size": "medium"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "spm-B-07",
+      "number": 19,
+      "set": 2,
+      "matrix": [
+        {
+          "shape": "hexagon",
+          "count": 4,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "hexagon",
+          "count": 1,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "hexagon",
+          "count": 2,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "hexagon",
+          "count": 4,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "small"
+        },
+        {
+          "shape": "hexagon",
+          "count": 1,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "small"
+        },
+        {
+          "shape": "hexagon",
+          "count": 2,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "small"
+        },
+        {
+          "shape": "hexagon",
+          "count": 4,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "hexagon",
+          "count": 1,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "hexagon",
+          "count": 2,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "medium"
+        }
+      ],
+      "missing": 8,
+      "options": [
+        {
+          "shape": "circle",
+          "count": 2,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "hexagon",
+          "count": 2,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "hexagon",
+          "count": 1,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "hexagon",
+          "count": 2,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "hexagon",
+          "count": 2,
+          "rotation": 3,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "square",
+          "count": 2,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "medium"
+        }
+      ],
+      "correct": 1
+    },
+    {
+      "id": "spm-B-08",
+      "number": 20,
+      "set": 2,
+      "matrix": [
+        {
+          "shape": "circle",
+          "count": 1,
+          "rotation": 0,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "circle",
+          "count": 1,
+          "rotation": 0,
+          "fill": "outline",
+          "size": "small"
+        },
+        {
+          "shape": "circle",
+          "count": 1,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "small"
+        },
+        {
+          "shape": "circle",
+          "count": 1,
+          "rotation": 1,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "circle",
+          "count": 1,
+          "rotation": 1,
+          "fill": "outline",
+          "size": "small"
+        },
+        {
+          "shape": "circle",
+          "count": 1,
+          "rotation": 1,
+          "fill": "solid",
+          "size": "small"
+        },
+        {
+          "shape": "circle",
+          "count": 1,
+          "rotation": 2,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "circle",
+          "count": 1,
+          "rotation": 2,
+          "fill": "outline",
+          "size": "small"
+        },
+        {
+          "shape": "circle",
+          "count": 1,
+          "rotation": 2,
+          "fill": "solid",
+          "size": "small"
+        }
+      ],
+      "missing": 8,
+      "options": [
+        {
+          "shape": "circle",
+          "count": 2,
+          "rotation": 2,
+          "fill": "solid",
+          "size": "small"
+        },
+        {
+          "shape": "square",
+          "count": 1,
+          "rotation": 2,
+          "fill": "solid",
+          "size": "small"
+        },
+        {
+          "shape": "circle",
+          "count": 1,
+          "rotation": 2,
+          "fill": "solid",
+          "size": "small"
+        },
+        {
+          "shape": "circle",
+          "count": 1,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "small"
+        },
+        {
+          "shape": "circle",
+          "count": 1,
+          "rotation": 2,
+          "fill": "outline",
+          "size": "small"
+        },
+        {
+          "shape": "triangle",
+          "count": 1,
+          "rotation": 2,
+          "fill": "solid",
+          "size": "small"
+        }
+      ],
+      "correct": 2
+    },
+    {
+      "id": "spm-B-09",
+      "number": 21,
+      "set": 2,
+      "matrix": [
+        {
+          "shape": "square",
+          "count": 2,
+          "rotation": 1,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "square",
+          "count": 2,
+          "rotation": 1,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "square",
+          "count": 2,
+          "rotation": 1,
+          "fill": "dashed",
+          "size": "medium"
+        },
+        {
+          "shape": "square",
+          "count": 2,
+          "rotation": 1,
+          "fill": "outline",
+          "size": "large"
+        },
+        {
+          "shape": "square",
+          "count": 2,
+          "rotation": 1,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "square",
+          "count": 2,
+          "rotation": 1,
+          "fill": "dashed",
+          "size": "large"
+        },
+        {
+          "shape": "square",
+          "count": 2,
+          "rotation": 1,
+          "fill": "outline",
+          "size": "small"
+        },
+        {
+          "shape": "square",
+          "count": 2,
+          "rotation": 1,
+          "fill": "solid",
+          "size": "small"
+        },
+        {
+          "shape": "square",
+          "count": 2,
+          "rotation": 1,
+          "fill": "dashed",
+          "size": "small"
+        }
+      ],
+      "missing": 8,
+      "options": [
+        {
+          "shape": "square",
+          "count": 2,
+          "rotation": 0,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "circle",
+          "count": 2,
+          "rotation": 1,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "square",
+          "count": 1,
+          "rotation": 1,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "square",
+          "count": 2,
+          "rotation": 1,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "square",
+          "count": 2,
+          "rotation": 1,
+          "fill": "outline",
+          "size": "small"
+        },
+        {
+          "shape": "triangle",
+          "count": 2,
+          "rotation": 1,
+          "fill": "dashed",
+          "size": "small"
+        }
+      ],
+      "correct": 3
+    },
+    {
+      "id": "spm-B-10",
+      "number": 22,
+      "set": 2,
+      "matrix": [
+        {
+          "shape": "triangle",
+          "count": 3,
+          "rotation": 2,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "triangle",
+          "count": 3,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "triangle",
+          "count": 3,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "triangle",
+          "count": 3,
+          "rotation": 2,
+          "fill": "solid",
+          "size": "small"
+        },
+        {
+          "shape": "triangle",
+          "count": 3,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "small"
+        },
+        {
+          "shape": "triangle",
+          "count": 3,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "small"
+        },
+        {
+          "shape": "triangle",
+          "count": 3,
+          "rotation": 2,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "triangle",
+          "count": 3,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "triangle",
+          "count": 3,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "medium"
+        }
+      ],
+      "missing": 8,
+      "options": [
+        {
+          "shape": "triangle",
+          "count": 3,
+          "rotation": 0,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "circle",
+          "count": 3,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "triangle",
+          "count": 1,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "triangle",
+          "count": 3,
+          "rotation": 1,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "triangle",
+          "count": 3,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "square",
+          "count": 3,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "medium"
+        }
+      ],
+      "correct": 4
+    },
+    {
+      "id": "spm-B-11",
+      "number": 23,
+      "set": 2,
+      "matrix": [
+        {
+          "shape": "diamond",
+          "count": 4,
+          "rotation": 3,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "hexagon",
+          "count": 4,
+          "rotation": 3,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "circle",
+          "count": 4,
+          "rotation": 3,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "diamond",
+          "count": 1,
+          "rotation": 3,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "hexagon",
+          "count": 1,
+          "rotation": 3,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "circle",
+          "count": 1,
+          "rotation": 3,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "diamond",
+          "count": 2,
+          "rotation": 3,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "hexagon",
+          "count": 2,
+          "rotation": 3,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "circle",
+          "count": 2,
+          "rotation": 3,
+          "fill": "dashed",
+          "size": "small"
+        }
+      ],
+      "missing": 8,
+      "options": [
+        {
+          "shape": "triangle",
+          "count": 2,
+          "rotation": 3,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "square",
+          "count": 2,
+          "rotation": 3,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "circle",
+          "count": 1,
+          "rotation": 3,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "circle",
+          "count": 2,
+          "rotation": 0,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "circle",
+          "count": 2,
+          "rotation": 3,
+          "fill": "outline",
+          "size": "small"
+        },
+        {
+          "shape": "circle",
+          "count": 2,
+          "rotation": 3,
+          "fill": "dashed",
+          "size": "small"
+        }
+      ],
+      "correct": 5
+    },
+    {
+      "id": "spm-B-12",
+      "number": 24,
+      "set": 2,
+      "matrix": [
+        {
+          "shape": "hexagon",
+          "count": 1,
+          "rotation": 0,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "circle",
+          "count": 1,
+          "rotation": 0,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "square",
+          "count": 1,
+          "rotation": 0,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "hexagon",
+          "count": 1,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "circle",
+          "count": 1,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "square",
+          "count": 1,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "hexagon",
+          "count": 1,
+          "rotation": 0,
+          "fill": "dashed",
+          "size": "medium"
+        },
+        {
+          "shape": "circle",
+          "count": 1,
+          "rotation": 0,
+          "fill": "dashed",
+          "size": "medium"
+        },
+        {
+          "shape": "square",
+          "count": 1,
+          "rotation": 0,
+          "fill": "dashed",
+          "size": "medium"
+        }
+      ],
+      "missing": 8,
+      "options": [
+        {
+          "shape": "square",
+          "count": 1,
+          "rotation": 0,
+          "fill": "dashed",
+          "size": "medium"
+        },
+        {
+          "shape": "circle",
+          "count": 1,
+          "rotation": 0,
+          "fill": "dashed",
+          "size": "medium"
+        },
+        {
+          "shape": "square",
+          "count": 2,
+          "rotation": 0,
+          "fill": "dashed",
+          "size": "medium"
+        },
+        {
+          "shape": "square",
+          "count": 1,
+          "rotation": 1,
+          "fill": "dashed",
+          "size": "medium"
+        },
+        {
+          "shape": "square",
+          "count": 1,
+          "rotation": 0,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "triangle",
+          "count": 1,
+          "rotation": 0,
+          "fill": "dashed",
+          "size": "medium"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "spm-C-01",
+      "number": 25,
+      "set": 3,
+      "matrix": [
+        {
+          "shape": "square",
+          "count": 1,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "triangle",
+          "count": 1,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "small"
+        },
+        {
+          "shape": "diamond",
+          "count": 1,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "square",
+          "count": 1,
+          "rotation": 0,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "triangle",
+          "count": 1,
+          "rotation": 0,
+          "fill": "dashed",
+          "size": "medium"
+        },
+        {
+          "shape": "diamond",
+          "count": 1,
+          "rotation": 0,
+          "fill": "dashed",
+          "size": "large"
+        },
+        {
+          "shape": "square",
+          "count": 1,
+          "rotation": 0,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "triangle",
+          "count": 1,
+          "rotation": 0,
+          "fill": "outline",
+          "size": "large"
+        },
+        {
+          "shape": "diamond",
+          "count": 1,
+          "rotation": 0,
+          "fill": "outline",
+          "size": "small"
+        }
+      ],
+      "missing": 8,
+      "options": [
+        {
+          "shape": "circle",
+          "count": 1,
+          "rotation": 0,
+          "fill": "outline",
+          "size": "small"
+        },
+        {
+          "shape": "diamond",
+          "count": 1,
+          "rotation": 0,
+          "fill": "outline",
+          "size": "small"
+        },
+        {
+          "shape": "diamond",
+          "count": 2,
+          "rotation": 0,
+          "fill": "outline",
+          "size": "small"
+        },
+        {
+          "shape": "diamond",
+          "count": 1,
+          "rotation": 1,
+          "fill": "outline",
+          "size": "small"
+        },
+        {
+          "shape": "diamond",
+          "count": 1,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "small"
+        },
+        {
+          "shape": "square",
+          "count": 1,
+          "rotation": 0,
+          "fill": "outline",
+          "size": "small"
+        },
+        {
+          "shape": "diamond",
+          "count": 3,
+          "rotation": 0,
+          "fill": "outline",
+          "size": "small"
+        },
+        {
+          "shape": "diamond",
+          "count": 1,
+          "rotation": 2,
+          "fill": "outline",
+          "size": "small"
+        }
+      ],
+      "correct": 1
+    },
+    {
+      "id": "spm-C-02",
+      "number": 26,
+      "set": 3,
+      "matrix": [
+        {
+          "shape": "triangle",
+          "count": 2,
+          "rotation": 1,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "diamond",
+          "count": 3,
+          "rotation": 1,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "hexagon",
+          "count": 4,
+          "rotation": 1,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "diamond",
+          "count": 2,
+          "rotation": 2,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "hexagon",
+          "count": 3,
+          "rotation": 2,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "circle",
+          "count": 4,
+          "rotation": 2,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "hexagon",
+          "count": 2,
+          "rotation": 3,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "circle",
+          "count": 3,
+          "rotation": 3,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "square",
+          "count": 4,
+          "rotation": 3,
+          "fill": "dashed",
+          "size": "small"
+        }
+      ],
+      "missing": 8,
+      "options": [
+        {
+          "shape": "square",
+          "count": 1,
+          "rotation": 3,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "circle",
+          "count": 4,
+          "rotation": 3,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "square",
+          "count": 4,
+          "rotation": 3,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "square",
+          "count": 4,
+          "rotation": 0,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "square",
+          "count": 4,
+          "rotation": 3,
+          "fill": "outline",
+          "size": "small"
+        },
+        {
+          "shape": "triangle",
+          "count": 4,
+          "rotation": 3,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "square",
+          "count": 2,
+          "rotation": 3,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "square",
+          "count": 4,
+          "rotation": 1,
+          "fill": "dashed",
+          "size": "small"
+        }
+      ],
+      "correct": 2
+    },
+    {
+      "id": "spm-C-03",
+      "number": 27,
+      "set": 3,
+      "matrix": [
+        {
+          "shape": "diamond",
+          "count": 3,
+          "rotation": 2,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "diamond",
+          "count": 4,
+          "rotation": 2,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "diamond",
+          "count": 1,
+          "rotation": 2,
+          "fill": "dashed",
+          "size": "medium"
+        },
+        {
+          "shape": "diamond",
+          "count": 4,
+          "rotation": 2,
+          "fill": "outline",
+          "size": "large"
+        },
+        {
+          "shape": "diamond",
+          "count": 1,
+          "rotation": 2,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "diamond",
+          "count": 2,
+          "rotation": 2,
+          "fill": "dashed",
+          "size": "large"
+        },
+        {
+          "shape": "diamond",
+          "count": 1,
+          "rotation": 2,
+          "fill": "outline",
+          "size": "small"
+        },
+        {
+          "shape": "diamond",
+          "count": 2,
+          "rotation": 2,
+          "fill": "solid",
+          "size": "small"
+        },
+        {
+          "shape": "diamond",
+          "count": 3,
+          "rotation": 2,
+          "fill": "dashed",
+          "size": "small"
+        }
+      ],
+      "missing": 8,
+      "options": [
+        {
+          "shape": "diamond",
+          "count": 3,
+          "rotation": 0,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "circle",
+          "count": 3,
+          "rotation": 2,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "diamond",
+          "count": 1,
+          "rotation": 2,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "diamond",
+          "count": 3,
+          "rotation": 2,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "diamond",
+          "count": 3,
+          "rotation": 2,
+          "fill": "outline",
+          "size": "small"
+        },
+        {
+          "shape": "square",
+          "count": 3,
+          "rotation": 2,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "diamond",
+          "count": 2,
+          "rotation": 2,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "diamond",
+          "count": 3,
+          "rotation": 1,
+          "fill": "dashed",
+          "size": "small"
+        }
+      ],
+      "correct": 3
+    },
+    {
+      "id": "spm-C-04",
+      "number": 28,
+      "set": 3,
+      "matrix": [
+        {
+          "shape": "hexagon",
+          "count": 4,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "hexagon",
+          "count": 4,
+          "rotation": 0,
+          "fill": "dashed",
+          "size": "large"
+        },
+        {
+          "shape": "hexagon",
+          "count": 4,
+          "rotation": 1,
+          "fill": "outline",
+          "size": "large"
+        },
+        {
+          "shape": "circle",
+          "count": 4,
+          "rotation": 3,
+          "fill": "dashed",
+          "size": "large"
+        },
+        {
+          "shape": "circle",
+          "count": 4,
+          "rotation": 0,
+          "fill": "outline",
+          "size": "large"
+        },
+        {
+          "shape": "circle",
+          "count": 4,
+          "rotation": 1,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "square",
+          "count": 4,
+          "rotation": 3,
+          "fill": "outline",
+          "size": "large"
+        },
+        {
+          "shape": "square",
+          "count": 4,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "square",
+          "count": 4,
+          "rotation": 1,
+          "fill": "dashed",
+          "size": "large"
+        }
+      ],
+      "missing": 8,
+      "options": [
+        {
+          "shape": "square",
+          "count": 4,
+          "rotation": 1,
+          "fill": "outline",
+          "size": "large"
+        },
+        {
+          "shape": "circle",
+          "count": 4,
+          "rotation": 1,
+          "fill": "dashed",
+          "size": "large"
+        },
+        {
+          "shape": "square",
+          "count": 1,
+          "rotation": 1,
+          "fill": "dashed",
+          "size": "large"
+        },
+        {
+          "shape": "square",
+          "count": 4,
+          "rotation": 0,
+          "fill": "dashed",
+          "size": "large"
+        },
+        {
+          "shape": "square",
+          "count": 4,
+          "rotation": 1,
+          "fill": "dashed",
+          "size": "large"
+        },
+        {
+          "shape": "triangle",
+          "count": 4,
+          "rotation": 1,
+          "fill": "dashed",
+          "size": "large"
+        },
+        {
+          "shape": "square",
+          "count": 2,
+          "rotation": 1,
+          "fill": "dashed",
+          "size": "large"
+        },
+        {
+          "shape": "square",
+          "count": 4,
+          "rotation": 2,
+          "fill": "dashed",
+          "size": "large"
+        }
+      ],
+      "correct": 4
+    },
+    {
+      "id": "spm-C-05",
+      "number": 29,
+      "set": 3,
+      "matrix": [
+        {
+          "shape": "circle",
+          "count": 1,
+          "rotation": 0,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "circle",
+          "count": 1,
+          "rotation": 1,
+          "fill": "dashed",
+          "size": "medium"
+        },
+        {
+          "shape": "circle",
+          "count": 1,
+          "rotation": 2,
+          "fill": "dashed",
+          "size": "large"
+        },
+        {
+          "shape": "circle",
+          "count": 2,
+          "rotation": 1,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "circle",
+          "count": 2,
+          "rotation": 2,
+          "fill": "dashed",
+          "size": "medium"
+        },
+        {
+          "shape": "circle",
+          "count": 2,
+          "rotation": 3,
+          "fill": "dashed",
+          "size": "large"
+        },
+        {
+          "shape": "circle",
+          "count": 3,
+          "rotation": 2,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "circle",
+          "count": 3,
+          "rotation": 3,
+          "fill": "dashed",
+          "size": "medium"
+        },
+        {
+          "shape": "circle",
+          "count": 3,
+          "rotation": 0,
+          "fill": "dashed",
+          "size": "large"
+        }
+      ],
+      "missing": 8,
+      "options": [
+        {
+          "shape": "triangle",
+          "count": 3,
+          "rotation": 0,
+          "fill": "dashed",
+          "size": "large"
+        },
+        {
+          "shape": "square",
+          "count": 3,
+          "rotation": 0,
+          "fill": "dashed",
+          "size": "large"
+        },
+        {
+          "shape": "circle",
+          "count": 1,
+          "rotation": 0,
+          "fill": "dashed",
+          "size": "large"
+        },
+        {
+          "shape": "circle",
+          "count": 3,
+          "rotation": 1,
+          "fill": "dashed",
+          "size": "large"
+        },
+        {
+          "shape": "circle",
+          "count": 3,
+          "rotation": 0,
+          "fill": "outline",
+          "size": "large"
+        },
+        {
+          "shape": "circle",
+          "count": 3,
+          "rotation": 0,
+          "fill": "dashed",
+          "size": "large"
+        },
+        {
+          "shape": "circle",
+          "count": 2,
+          "rotation": 0,
+          "fill": "dashed",
+          "size": "large"
+        },
+        {
+          "shape": "circle",
+          "count": 3,
+          "rotation": 2,
+          "fill": "dashed",
+          "size": "large"
+        }
+      ],
+      "correct": 5
+    },
+    {
+      "id": "spm-C-06",
+      "number": 30,
+      "set": 3,
+      "matrix": [
+        {
+          "shape": "square",
+          "count": 2,
+          "rotation": 1,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "triangle",
+          "count": 2,
+          "rotation": 1,
+          "fill": "outline",
+          "size": "large"
+        },
+        {
+          "shape": "diamond",
+          "count": 2,
+          "rotation": 1,
+          "fill": "outline",
+          "size": "small"
+        },
+        {
+          "shape": "square",
+          "count": 2,
+          "rotation": 1,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "triangle",
+          "count": 2,
+          "rotation": 1,
+          "fill": "solid",
+          "size": "small"
+        },
+        {
+          "shape": "diamond",
+          "count": 2,
+          "rotation": 1,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "square",
+          "count": 2,
+          "rotation": 1,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "triangle",
+          "count": 2,
+          "rotation": 1,
+          "fill": "dashed",
+          "size": "medium"
+        },
+        {
+          "shape": "diamond",
+          "count": 2,
+          "rotation": 1,
+          "fill": "dashed",
+          "size": "large"
+        }
+      ],
+      "missing": 8,
+      "options": [
+        {
+          "shape": "diamond",
+          "count": 3,
+          "rotation": 1,
+          "fill": "dashed",
+          "size": "large"
+        },
+        {
+          "shape": "circle",
+          "count": 2,
+          "rotation": 1,
+          "fill": "dashed",
+          "size": "large"
+        },
+        {
+          "shape": "diamond",
+          "count": 1,
+          "rotation": 1,
+          "fill": "dashed",
+          "size": "large"
+        },
+        {
+          "shape": "diamond",
+          "count": 2,
+          "rotation": 0,
+          "fill": "dashed",
+          "size": "large"
+        },
+        {
+          "shape": "diamond",
+          "count": 2,
+          "rotation": 1,
+          "fill": "outline",
+          "size": "large"
+        },
+        {
+          "shape": "square",
+          "count": 2,
+          "rotation": 1,
+          "fill": "dashed",
+          "size": "large"
+        },
+        {
+          "shape": "diamond",
+          "count": 2,
+          "rotation": 1,
+          "fill": "dashed",
+          "size": "large"
+        },
+        {
+          "shape": "diamond",
+          "count": 2,
+          "rotation": 2,
+          "fill": "dashed",
+          "size": "large"
+        }
+      ],
+      "correct": 6
+    },
+    {
+      "id": "spm-C-07",
+      "number": 31,
+      "set": 3,
+      "matrix": [
+        {
+          "shape": "triangle",
+          "count": 3,
+          "rotation": 2,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "diamond",
+          "count": 4,
+          "rotation": 2,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "hexagon",
+          "count": 1,
+          "rotation": 2,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "diamond",
+          "count": 3,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "hexagon",
+          "count": 4,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "circle",
+          "count": 1,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "hexagon",
+          "count": 3,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "circle",
+          "count": 4,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "square",
+          "count": 1,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "large"
+        }
+      ],
+      "missing": 8,
+      "options": [
+        {
+          "shape": "square",
+          "count": 1,
+          "rotation": 2,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "circle",
+          "count": 1,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "square",
+          "count": 2,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "square",
+          "count": 1,
+          "rotation": 1,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "square",
+          "count": 1,
+          "rotation": 0,
+          "fill": "outline",
+          "size": "large"
+        },
+        {
+          "shape": "triangle",
+          "count": 1,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "square",
+          "count": 3,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "square",
+          "count": 1,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "large"
+        }
+      ],
+      "correct": 7
+    },
+    {
+      "id": "spm-C-08",
+      "number": 32,
+      "set": 3,
+      "matrix": [
+        {
+          "shape": "diamond",
+          "count": 4,
+          "rotation": 3,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "diamond",
+          "count": 1,
+          "rotation": 3,
+          "fill": "outline",
+          "size": "small"
+        },
+        {
+          "shape": "diamond",
+          "count": 2,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "small"
+        },
+        {
+          "shape": "diamond",
+          "count": 1,
+          "rotation": 3,
+          "fill": "dashed",
+          "size": "medium"
+        },
+        {
+          "shape": "diamond",
+          "count": 2,
+          "rotation": 3,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "diamond",
+          "count": 3,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "diamond",
+          "count": 2,
+          "rotation": 3,
+          "fill": "dashed",
+          "size": "large"
+        },
+        {
+          "shape": "diamond",
+          "count": 3,
+          "rotation": 3,
+          "fill": "outline",
+          "size": "large"
+        },
+        {
+          "shape": "diamond",
+          "count": 4,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "large"
+        }
+      ],
+      "missing": 8,
+      "options": [
+        {
+          "shape": "diamond",
+          "count": 4,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "circle",
+          "count": 4,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "diamond",
+          "count": 1,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "diamond",
+          "count": 4,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "diamond",
+          "count": 4,
+          "rotation": 3,
+          "fill": "outline",
+          "size": "large"
+        },
+        {
+          "shape": "square",
+          "count": 4,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "diamond",
+          "count": 2,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "diamond",
+          "count": 4,
+          "rotation": 1,
+          "fill": "solid",
+          "size": "large"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "spm-C-09",
+      "number": 33,
+      "set": 3,
+      "matrix": [
+        {
+          "shape": "hexagon",
+          "count": 1,
+          "rotation": 0,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "hexagon",
+          "count": 1,
+          "rotation": 1,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "hexagon",
+          "count": 1,
+          "rotation": 2,
+          "fill": "dashed",
+          "size": "medium"
+        },
+        {
+          "shape": "circle",
+          "count": 1,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "circle",
+          "count": 1,
+          "rotation": 1,
+          "fill": "dashed",
+          "size": "medium"
+        },
+        {
+          "shape": "circle",
+          "count": 1,
+          "rotation": 2,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "square",
+          "count": 1,
+          "rotation": 0,
+          "fill": "dashed",
+          "size": "medium"
+        },
+        {
+          "shape": "square",
+          "count": 1,
+          "rotation": 1,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "square",
+          "count": 1,
+          "rotation": 2,
+          "fill": "solid",
+          "size": "medium"
+        }
+      ],
+      "missing": 8,
+      "options": [
+        {
+          "shape": "circle",
+          "count": 1,
+          "rotation": 2,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "square",
+          "count": 1,
+          "rotation": 2,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "square",
+          "count": 2,
+          "rotation": 2,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "square",
+          "count": 1,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "square",
+          "count": 1,
+          "rotation": 2,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "triangle",
+          "count": 1,
+          "rotation": 2,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "square",
+          "count": 3,
+          "rotation": 2,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "square",
+          "count": 1,
+          "rotation": 1,
+          "fill": "solid",
+          "size": "medium"
+        }
+      ],
+      "correct": 1
+    },
+    {
+      "id": "spm-C-10",
+      "number": 34,
+      "set": 3,
+      "matrix": [
+        {
+          "shape": "circle",
+          "count": 2,
+          "rotation": 1,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "circle",
+          "count": 2,
+          "rotation": 2,
+          "fill": "solid",
+          "size": "small"
+        },
+        {
+          "shape": "circle",
+          "count": 2,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "circle",
+          "count": 3,
+          "rotation": 2,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "circle",
+          "count": 3,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "small"
+        },
+        {
+          "shape": "circle",
+          "count": 3,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "circle",
+          "count": 4,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "circle",
+          "count": 4,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "small"
+        },
+        {
+          "shape": "circle",
+          "count": 4,
+          "rotation": 1,
+          "fill": "solid",
+          "size": "medium"
+        }
+      ],
+      "missing": 8,
+      "options": [
+        {
+          "shape": "circle",
+          "count": 1,
+          "rotation": 1,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "square",
+          "count": 4,
+          "rotation": 1,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "circle",
+          "count": 4,
+          "rotation": 1,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "circle",
+          "count": 4,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "circle",
+          "count": 4,
+          "rotation": 1,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "triangle",
+          "count": 4,
+          "rotation": 1,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "circle",
+          "count": 2,
+          "rotation": 1,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "circle",
+          "count": 4,
+          "rotation": 2,
+          "fill": "solid",
+          "size": "medium"
+        }
+      ],
+      "correct": 2
+    },
+    {
+      "id": "spm-C-11",
+      "number": 35,
+      "set": 3,
+      "matrix": [
+        {
+          "shape": "square",
+          "count": 3,
+          "rotation": 2,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "triangle",
+          "count": 3,
+          "rotation": 2,
+          "fill": "dashed",
+          "size": "medium"
+        },
+        {
+          "shape": "diamond",
+          "count": 3,
+          "rotation": 2,
+          "fill": "dashed",
+          "size": "large"
+        },
+        {
+          "shape": "square",
+          "count": 3,
+          "rotation": 2,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "triangle",
+          "count": 3,
+          "rotation": 2,
+          "fill": "outline",
+          "size": "large"
+        },
+        {
+          "shape": "diamond",
+          "count": 3,
+          "rotation": 2,
+          "fill": "outline",
+          "size": "small"
+        },
+        {
+          "shape": "square",
+          "count": 3,
+          "rotation": 2,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "triangle",
+          "count": 3,
+          "rotation": 2,
+          "fill": "solid",
+          "size": "small"
+        },
+        {
+          "shape": "diamond",
+          "count": 3,
+          "rotation": 2,
+          "fill": "solid",
+          "size": "medium"
+        }
+      ],
+      "missing": 8,
+      "options": [
+        {
+          "shape": "diamond",
+          "count": 3,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "circle",
+          "count": 3,
+          "rotation": 2,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "diamond",
+          "count": 1,
+          "rotation": 2,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "diamond",
+          "count": 3,
+          "rotation": 2,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "diamond",
+          "count": 3,
+          "rotation": 2,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "square",
+          "count": 3,
+          "rotation": 2,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "diamond",
+          "count": 2,
+          "rotation": 2,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "diamond",
+          "count": 3,
+          "rotation": 1,
+          "fill": "solid",
+          "size": "medium"
+        }
+      ],
+      "correct": 3
+    },
+    {
+      "id": "spm-C-12",
+      "number": 36,
+      "set": 3,
+      "matrix": [
+        {
+          "shape": "triangle",
+          "count": 4,
+          "rotation": 3,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "diamond",
+          "count": 1,
+          "rotation": 3,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "hexagon",
+          "count": 2,
+          "rotation": 3,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "diamond",
+          "count": 4,
+          "rotation": 0,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "hexagon",
+          "count": 1,
+          "rotation": 0,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "circle",
+          "count": 2,
+          "rotation": 0,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "hexagon",
+          "count": 4,
+          "rotation": 1,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "circle",
+          "count": 1,
+          "rotation": 1,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "square",
+          "count": 2,
+          "rotation": 1,
+          "fill": "outline",
+          "size": "medium"
+        }
+      ],
+      "missing": 8,
+      "options": [
+        {
+          "shape": "square",
+          "count": 2,
+          "rotation": 1,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "circle",
+          "count": 2,
+          "rotation": 1,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "square",
+          "count": 1,
+          "rotation": 1,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "square",
+          "count": 2,
+          "rotation": 0,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "square",
+          "count": 2,
+          "rotation": 1,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "triangle",
+          "count": 2,
+          "rotation": 1,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "square",
+          "count": 3,
+          "rotation": 1,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "square",
+          "count": 2,
+          "rotation": 2,
+          "fill": "outline",
+          "size": "medium"
+        }
+      ],
+      "correct": 4
+    },
+    {
+      "id": "spm-D-01",
+      "number": 37,
+      "set": 4,
+      "matrix": [
+        {
+          "shape": "hexagon",
+          "count": 4,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "circle",
+          "count": 4,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "square",
+          "count": 4,
+          "rotation": 1,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "square",
+          "count": 4,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "triangle",
+          "count": 4,
+          "rotation": 1,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "diamond",
+          "count": 4,
+          "rotation": 2,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "diamond",
+          "count": 4,
+          "rotation": 1,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "hexagon",
+          "count": 4,
+          "rotation": 2,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "circle",
+          "count": 4,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "large"
+        }
+      ],
+      "missing": 8,
+      "options": [
+        {
+          "shape": "triangle",
+          "count": 4,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "square",
+          "count": 4,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "circle",
+          "count": 1,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "circle",
+          "count": 4,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "circle",
+          "count": 4,
+          "rotation": 3,
+          "fill": "outline",
+          "size": "large"
+        },
+        {
+          "shape": "circle",
+          "count": 4,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "circle",
+          "count": 2,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "circle",
+          "count": 4,
+          "rotation": 1,
+          "fill": "solid",
+          "size": "large"
+        }
+      ],
+      "correct": 5
+    },
+    {
+      "id": "spm-D-02",
+      "number": 38,
+      "set": 4,
+      "matrix": [
+        {
+          "shape": "circle",
+          "count": 1,
+          "rotation": 0,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "circle",
+          "count": 2,
+          "rotation": 1,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "circle",
+          "count": 3,
+          "rotation": 2,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "circle",
+          "count": 3,
+          "rotation": 1,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "circle",
+          "count": 4,
+          "rotation": 2,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "circle",
+          "count": 1,
+          "rotation": 3,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "circle",
+          "count": 1,
+          "rotation": 2,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "circle",
+          "count": 2,
+          "rotation": 3,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "circle",
+          "count": 3,
+          "rotation": 0,
+          "fill": "dashed",
+          "size": "small"
+        }
+      ],
+      "missing": 8,
+      "options": [
+        {
+          "shape": "circle",
+          "count": 2,
+          "rotation": 0,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "square",
+          "count": 3,
+          "rotation": 0,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "circle",
+          "count": 1,
+          "rotation": 0,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "circle",
+          "count": 3,
+          "rotation": 1,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "circle",
+          "count": 3,
+          "rotation": 0,
+          "fill": "outline",
+          "size": "small"
+        },
+        {
+          "shape": "triangle",
+          "count": 3,
+          "rotation": 0,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "circle",
+          "count": 3,
+          "rotation": 0,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "circle",
+          "count": 3,
+          "rotation": 2,
+          "fill": "dashed",
+          "size": "small"
+        }
+      ],
+      "correct": 6
+    },
+    {
+      "id": "spm-D-03",
+      "number": 39,
+      "set": 4,
+      "matrix": [
+        {
+          "shape": "square",
+          "count": 2,
+          "rotation": 1,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "square",
+          "count": 2,
+          "rotation": 2,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "square",
+          "count": 2,
+          "rotation": 3,
+          "fill": "dashed",
+          "size": "medium"
+        },
+        {
+          "shape": "square",
+          "count": 2,
+          "rotation": 2,
+          "fill": "dashed",
+          "size": "medium"
+        },
+        {
+          "shape": "square",
+          "count": 2,
+          "rotation": 3,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "square",
+          "count": 2,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "square",
+          "count": 2,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "square",
+          "count": 2,
+          "rotation": 0,
+          "fill": "dashed",
+          "size": "medium"
+        },
+        {
+          "shape": "square",
+          "count": 2,
+          "rotation": 1,
+          "fill": "outline",
+          "size": "medium"
+        }
+      ],
+      "missing": 8,
+      "options": [
+        {
+          "shape": "square",
+          "count": 2,
+          "rotation": 2,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "circle",
+          "count": 2,
+          "rotation": 1,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "square",
+          "count": 1,
+          "rotation": 1,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "square",
+          "count": 2,
+          "rotation": 0,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "square",
+          "count": 2,
+          "rotation": 1,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "triangle",
+          "count": 2,
+          "rotation": 1,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "square",
+          "count": 3,
+          "rotation": 1,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "square",
+          "count": 2,
+          "rotation": 1,
+          "fill": "outline",
+          "size": "medium"
+        }
+      ],
+      "correct": 7
+    },
+    {
+      "id": "spm-D-04",
+      "number": 40,
+      "set": 4,
+      "matrix": [
+        {
+          "shape": "triangle",
+          "count": 3,
+          "rotation": 2,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "triangle",
+          "count": 3,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "triangle",
+          "count": 3,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "small"
+        },
+        {
+          "shape": "triangle",
+          "count": 3,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "small"
+        },
+        {
+          "shape": "triangle",
+          "count": 3,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "triangle",
+          "count": 3,
+          "rotation": 1,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "triangle",
+          "count": 3,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "triangle",
+          "count": 3,
+          "rotation": 1,
+          "fill": "solid",
+          "size": "small"
+        },
+        {
+          "shape": "triangle",
+          "count": 3,
+          "rotation": 2,
+          "fill": "solid",
+          "size": "large"
+        }
+      ],
+      "missing": 8,
+      "options": [
+        {
+          "shape": "triangle",
+          "count": 3,
+          "rotation": 2,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "circle",
+          "count": 3,
+          "rotation": 2,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "triangle",
+          "count": 1,
+          "rotation": 2,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "triangle",
+          "count": 3,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "triangle",
+          "count": 3,
+          "rotation": 2,
+          "fill": "outline",
+          "size": "large"
+        },
+        {
+          "shape": "square",
+          "count": 3,
+          "rotation": 2,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "triangle",
+          "count": 2,
+          "rotation": 2,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "triangle",
+          "count": 3,
+          "rotation": 1,
+          "fill": "solid",
+          "size": "large"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "spm-D-05",
+      "number": 41,
+      "set": 4,
+      "matrix": [
+        {
+          "shape": "diamond",
+          "count": 4,
+          "rotation": 3,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "diamond",
+          "count": 4,
+          "rotation": 0,
+          "fill": "dashed",
+          "size": "medium"
+        },
+        {
+          "shape": "diamond",
+          "count": 4,
+          "rotation": 1,
+          "fill": "dashed",
+          "size": "large"
+        },
+        {
+          "shape": "diamond",
+          "count": 4,
+          "rotation": 0,
+          "fill": "dashed",
+          "size": "large"
+        },
+        {
+          "shape": "diamond",
+          "count": 4,
+          "rotation": 1,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "diamond",
+          "count": 4,
+          "rotation": 2,
+          "fill": "dashed",
+          "size": "medium"
+        },
+        {
+          "shape": "diamond",
+          "count": 4,
+          "rotation": 1,
+          "fill": "dashed",
+          "size": "medium"
+        },
+        {
+          "shape": "diamond",
+          "count": 4,
+          "rotation": 2,
+          "fill": "dashed",
+          "size": "large"
+        },
+        {
+          "shape": "diamond",
+          "count": 4,
+          "rotation": 3,
+          "fill": "dashed",
+          "size": "small"
+        }
+      ],
+      "missing": 8,
+      "options": [
+        {
+          "shape": "circle",
+          "count": 4,
+          "rotation": 3,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "diamond",
+          "count": 4,
+          "rotation": 3,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "diamond",
+          "count": 1,
+          "rotation": 3,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "diamond",
+          "count": 4,
+          "rotation": 0,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "diamond",
+          "count": 4,
+          "rotation": 3,
+          "fill": "outline",
+          "size": "small"
+        },
+        {
+          "shape": "square",
+          "count": 4,
+          "rotation": 3,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "diamond",
+          "count": 2,
+          "rotation": 3,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "diamond",
+          "count": 4,
+          "rotation": 1,
+          "fill": "dashed",
+          "size": "small"
+        }
+      ],
+      "correct": 1
+    },
+    {
+      "id": "spm-D-06",
+      "number": 42,
+      "set": 4,
+      "matrix": [
+        {
+          "shape": "hexagon",
+          "count": 1,
+          "rotation": 0,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "circle",
+          "count": 1,
+          "rotation": 1,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "square",
+          "count": 1,
+          "rotation": 2,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "square",
+          "count": 1,
+          "rotation": 1,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "triangle",
+          "count": 1,
+          "rotation": 2,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "diamond",
+          "count": 1,
+          "rotation": 3,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "diamond",
+          "count": 1,
+          "rotation": 2,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "hexagon",
+          "count": 1,
+          "rotation": 3,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "circle",
+          "count": 1,
+          "rotation": 0,
+          "fill": "outline",
+          "size": "medium"
+        }
+      ],
+      "missing": 8,
+      "options": [
+        {
+          "shape": "circle",
+          "count": 2,
+          "rotation": 0,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "square",
+          "count": 1,
+          "rotation": 0,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "circle",
+          "count": 1,
+          "rotation": 0,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "circle",
+          "count": 1,
+          "rotation": 1,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "circle",
+          "count": 1,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "triangle",
+          "count": 1,
+          "rotation": 0,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "circle",
+          "count": 3,
+          "rotation": 0,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "circle",
+          "count": 1,
+          "rotation": 2,
+          "fill": "outline",
+          "size": "medium"
+        }
+      ],
+      "correct": 2
+    },
+    {
+      "id": "spm-D-07",
+      "number": 43,
+      "set": 4,
+      "matrix": [
+        {
+          "shape": "circle",
+          "count": 2,
+          "rotation": 1,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "circle",
+          "count": 3,
+          "rotation": 2,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "circle",
+          "count": 4,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "circle",
+          "count": 4,
+          "rotation": 2,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "circle",
+          "count": 1,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "circle",
+          "count": 2,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "circle",
+          "count": 2,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "circle",
+          "count": 3,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "circle",
+          "count": 4,
+          "rotation": 1,
+          "fill": "solid",
+          "size": "large"
+        }
+      ],
+      "missing": 8,
+      "options": [
+        {
+          "shape": "circle",
+          "count": 4,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "square",
+          "count": 4,
+          "rotation": 1,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "circle",
+          "count": 1,
+          "rotation": 1,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "circle",
+          "count": 4,
+          "rotation": 1,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "circle",
+          "count": 4,
+          "rotation": 1,
+          "fill": "outline",
+          "size": "large"
+        },
+        {
+          "shape": "triangle",
+          "count": 4,
+          "rotation": 1,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "circle",
+          "count": 2,
+          "rotation": 1,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "circle",
+          "count": 4,
+          "rotation": 2,
+          "fill": "solid",
+          "size": "large"
+        }
+      ],
+      "correct": 3
+    },
+    {
+      "id": "spm-D-08",
+      "number": 44,
+      "set": 4,
+      "matrix": [
+        {
+          "shape": "square",
+          "count": 3,
+          "rotation": 2,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "square",
+          "count": 3,
+          "rotation": 3,
+          "fill": "outline",
+          "size": "small"
+        },
+        {
+          "shape": "square",
+          "count": 3,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "small"
+        },
+        {
+          "shape": "square",
+          "count": 3,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "small"
+        },
+        {
+          "shape": "square",
+          "count": 3,
+          "rotation": 0,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "square",
+          "count": 3,
+          "rotation": 1,
+          "fill": "outline",
+          "size": "small"
+        },
+        {
+          "shape": "square",
+          "count": 3,
+          "rotation": 0,
+          "fill": "outline",
+          "size": "small"
+        },
+        {
+          "shape": "square",
+          "count": 3,
+          "rotation": 1,
+          "fill": "solid",
+          "size": "small"
+        },
+        {
+          "shape": "square",
+          "count": 3,
+          "rotation": 2,
+          "fill": "dashed",
+          "size": "small"
+        }
+      ],
+      "missing": 8,
+      "options": [
+        {
+          "shape": "square",
+          "count": 3,
+          "rotation": 2,
+          "fill": "outline",
+          "size": "small"
+        },
+        {
+          "shape": "circle",
+          "count": 3,
+          "rotation": 2,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "square",
+          "count": 1,
+          "rotation": 2,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "square",
+          "count": 3,
+          "rotation": 0,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "square",
+          "count": 3,
+          "rotation": 2,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "triangle",
+          "count": 3,
+          "rotation": 2,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "square",
+          "count": 2,
+          "rotation": 2,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "square",
+          "count": 3,
+          "rotation": 1,
+          "fill": "dashed",
+          "size": "small"
+        }
+      ],
+      "correct": 4
+    },
+    {
+      "id": "spm-D-09",
+      "number": 45,
+      "set": 4,
+      "matrix": [
+        {
+          "shape": "triangle",
+          "count": 4,
+          "rotation": 3,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "triangle",
+          "count": 4,
+          "rotation": 0,
+          "fill": "outline",
+          "size": "small"
+        },
+        {
+          "shape": "triangle",
+          "count": 4,
+          "rotation": 1,
+          "fill": "outline",
+          "size": "large"
+        },
+        {
+          "shape": "triangle",
+          "count": 4,
+          "rotation": 0,
+          "fill": "outline",
+          "size": "large"
+        },
+        {
+          "shape": "triangle",
+          "count": 4,
+          "rotation": 1,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "triangle",
+          "count": 4,
+          "rotation": 2,
+          "fill": "outline",
+          "size": "small"
+        },
+        {
+          "shape": "triangle",
+          "count": 4,
+          "rotation": 1,
+          "fill": "outline",
+          "size": "small"
+        },
+        {
+          "shape": "triangle",
+          "count": 4,
+          "rotation": 2,
+          "fill": "outline",
+          "size": "large"
+        },
+        {
+          "shape": "triangle",
+          "count": 4,
+          "rotation": 3,
+          "fill": "outline",
+          "size": "medium"
+        }
+      ],
+      "missing": 8,
+      "options": [
+        {
+          "shape": "square",
+          "count": 4,
+          "rotation": 3,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "circle",
+          "count": 4,
+          "rotation": 3,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "triangle",
+          "count": 1,
+          "rotation": 3,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "triangle",
+          "count": 4,
+          "rotation": 0,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "triangle",
+          "count": 4,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "triangle",
+          "count": 4,
+          "rotation": 3,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "triangle",
+          "count": 2,
+          "rotation": 3,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "triangle",
+          "count": 4,
+          "rotation": 1,
+          "fill": "outline",
+          "size": "medium"
+        }
+      ],
+      "correct": 5
+    },
+    {
+      "id": "spm-D-10",
+      "number": 46,
+      "set": 4,
+      "matrix": [
+        {
+          "shape": "diamond",
+          "count": 1,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "diamond",
+          "count": 1,
+          "rotation": 1,
+          "fill": "solid",
+          "size": "small"
+        },
+        {
+          "shape": "diamond",
+          "count": 1,
+          "rotation": 2,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "diamond",
+          "count": 1,
+          "rotation": 1,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "diamond",
+          "count": 1,
+          "rotation": 2,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "diamond",
+          "count": 1,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "small"
+        },
+        {
+          "shape": "diamond",
+          "count": 1,
+          "rotation": 2,
+          "fill": "solid",
+          "size": "small"
+        },
+        {
+          "shape": "diamond",
+          "count": 1,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "diamond",
+          "count": 1,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "large"
+        }
+      ],
+      "missing": 8,
+      "options": [
+        {
+          "shape": "diamond",
+          "count": 3,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "circle",
+          "count": 1,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "diamond",
+          "count": 2,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "diamond",
+          "count": 1,
+          "rotation": 1,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "diamond",
+          "count": 1,
+          "rotation": 0,
+          "fill": "outline",
+          "size": "large"
+        },
+        {
+          "shape": "square",
+          "count": 1,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "diamond",
+          "count": 1,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "diamond",
+          "count": 1,
+          "rotation": 2,
+          "fill": "solid",
+          "size": "large"
+        }
+      ],
+      "correct": 6
+    },
+    {
+      "id": "spm-D-11",
+      "number": 47,
+      "set": 4,
+      "matrix": [
+        {
+          "shape": "hexagon",
+          "count": 2,
+          "rotation": 1,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "circle",
+          "count": 2,
+          "rotation": 2,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "square",
+          "count": 2,
+          "rotation": 3,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "square",
+          "count": 2,
+          "rotation": 2,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "triangle",
+          "count": 2,
+          "rotation": 3,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "diamond",
+          "count": 2,
+          "rotation": 0,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "diamond",
+          "count": 2,
+          "rotation": 3,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "hexagon",
+          "count": 2,
+          "rotation": 0,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "circle",
+          "count": 2,
+          "rotation": 1,
+          "fill": "dashed",
+          "size": "small"
+        }
+      ],
+      "missing": 8,
+      "options": [
+        {
+          "shape": "circle",
+          "count": 2,
+          "rotation": 2,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "square",
+          "count": 2,
+          "rotation": 1,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "circle",
+          "count": 1,
+          "rotation": 1,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "circle",
+          "count": 2,
+          "rotation": 0,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "circle",
+          "count": 2,
+          "rotation": 1,
+          "fill": "outline",
+          "size": "small"
+        },
+        {
+          "shape": "triangle",
+          "count": 2,
+          "rotation": 1,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "circle",
+          "count": 3,
+          "rotation": 1,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "circle",
+          "count": 2,
+          "rotation": 1,
+          "fill": "dashed",
+          "size": "small"
+        }
+      ],
+      "correct": 7
+    },
+    {
+      "id": "spm-D-12",
+      "number": 48,
+      "set": 4,
+      "matrix": [
+        {
+          "shape": "circle",
+          "count": 3,
+          "rotation": 2,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "circle",
+          "count": 4,
+          "rotation": 3,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "circle",
+          "count": 1,
+          "rotation": 0,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "circle",
+          "count": 1,
+          "rotation": 3,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "circle",
+          "count": 2,
+          "rotation": 0,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "circle",
+          "count": 3,
+          "rotation": 1,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "circle",
+          "count": 3,
+          "rotation": 0,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "circle",
+          "count": 4,
+          "rotation": 1,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "circle",
+          "count": 1,
+          "rotation": 2,
+          "fill": "outline",
+          "size": "medium"
+        }
+      ],
+      "missing": 8,
+      "options": [
+        {
+          "shape": "circle",
+          "count": 1,
+          "rotation": 2,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "square",
+          "count": 1,
+          "rotation": 2,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "circle",
+          "count": 2,
+          "rotation": 2,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "circle",
+          "count": 1,
+          "rotation": 0,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "circle",
+          "count": 1,
+          "rotation": 2,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "triangle",
+          "count": 1,
+          "rotation": 2,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "circle",
+          "count": 3,
+          "rotation": 2,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "circle",
+          "count": 1,
+          "rotation": 1,
+          "fill": "outline",
+          "size": "medium"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "spm-E-01",
+      "number": 49,
+      "set": 5,
+      "matrix": [
+        {
+          "shape": "triangle",
+          "count": 3,
+          "rotation": 2,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "triangle",
+          "count": 4,
+          "rotation": 3,
+          "fill": "dashed",
+          "size": "large"
+        },
+        {
+          "shape": "triangle",
+          "count": 1,
+          "rotation": 0,
+          "fill": "outline",
+          "size": "large"
+        },
+        {
+          "shape": "diamond",
+          "count": 3,
+          "rotation": 0,
+          "fill": "dashed",
+          "size": "large"
+        },
+        {
+          "shape": "diamond",
+          "count": 4,
+          "rotation": 1,
+          "fill": "outline",
+          "size": "large"
+        },
+        {
+          "shape": "diamond",
+          "count": 1,
+          "rotation": 2,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "hexagon",
+          "count": 3,
+          "rotation": 2,
+          "fill": "outline",
+          "size": "large"
+        },
+        {
+          "shape": "hexagon",
+          "count": 4,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "hexagon",
+          "count": 1,
+          "rotation": 0,
+          "fill": "dashed",
+          "size": "large"
+        }
+      ],
+      "missing": 8,
+      "options": [
+        {
+          "shape": "circle",
+          "count": 1,
+          "rotation": 0,
+          "fill": "dashed",
+          "size": "large"
+        },
+        {
+          "shape": "hexagon",
+          "count": 1,
+          "rotation": 0,
+          "fill": "dashed",
+          "size": "large"
+        },
+        {
+          "shape": "hexagon",
+          "count": 2,
+          "rotation": 0,
+          "fill": "dashed",
+          "size": "large"
+        },
+        {
+          "shape": "hexagon",
+          "count": 1,
+          "rotation": 1,
+          "fill": "dashed",
+          "size": "large"
+        },
+        {
+          "shape": "hexagon",
+          "count": 1,
+          "rotation": 0,
+          "fill": "outline",
+          "size": "large"
+        },
+        {
+          "shape": "square",
+          "count": 1,
+          "rotation": 0,
+          "fill": "dashed",
+          "size": "large"
+        },
+        {
+          "shape": "hexagon",
+          "count": 3,
+          "rotation": 0,
+          "fill": "dashed",
+          "size": "large"
+        },
+        {
+          "shape": "hexagon",
+          "count": 1,
+          "rotation": 2,
+          "fill": "dashed",
+          "size": "large"
+        }
+      ],
+      "correct": 1
+    },
+    {
+      "id": "spm-E-02",
+      "number": 50,
+      "set": 5,
+      "matrix": [
+        {
+          "shape": "diamond",
+          "count": 4,
+          "rotation": 3,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "diamond",
+          "count": 4,
+          "rotation": 0,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "diamond",
+          "count": 4,
+          "rotation": 1,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "diamond",
+          "count": 1,
+          "rotation": 0,
+          "fill": "dashed",
+          "size": "large"
+        },
+        {
+          "shape": "diamond",
+          "count": 1,
+          "rotation": 1,
+          "fill": "outline",
+          "size": "small"
+        },
+        {
+          "shape": "diamond",
+          "count": 1,
+          "rotation": 2,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "diamond",
+          "count": 2,
+          "rotation": 1,
+          "fill": "dashed",
+          "size": "medium"
+        },
+        {
+          "shape": "diamond",
+          "count": 2,
+          "rotation": 2,
+          "fill": "outline",
+          "size": "large"
+        },
+        {
+          "shape": "diamond",
+          "count": 2,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "small"
+        }
+      ],
+      "missing": 8,
+      "options": [
+        {
+          "shape": "diamond",
+          "count": 1,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "small"
+        },
+        {
+          "shape": "circle",
+          "count": 2,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "small"
+        },
+        {
+          "shape": "diamond",
+          "count": 2,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "small"
+        },
+        {
+          "shape": "diamond",
+          "count": 2,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "small"
+        },
+        {
+          "shape": "diamond",
+          "count": 2,
+          "rotation": 3,
+          "fill": "outline",
+          "size": "small"
+        },
+        {
+          "shape": "square",
+          "count": 2,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "small"
+        },
+        {
+          "shape": "diamond",
+          "count": 3,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "small"
+        },
+        {
+          "shape": "diamond",
+          "count": 2,
+          "rotation": 1,
+          "fill": "solid",
+          "size": "small"
+        }
+      ],
+      "correct": 2
+    },
+    {
+      "id": "spm-E-03",
+      "number": 51,
+      "set": 5,
+      "matrix": [
+        {
+          "shape": "hexagon",
+          "count": 1,
+          "rotation": 0,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "circle",
+          "count": 1,
+          "rotation": 1,
+          "fill": "outline",
+          "size": "large"
+        },
+        {
+          "shape": "square",
+          "count": 1,
+          "rotation": 2,
+          "fill": "outline",
+          "size": "small"
+        },
+        {
+          "shape": "square",
+          "count": 1,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "triangle",
+          "count": 1,
+          "rotation": 1,
+          "fill": "solid",
+          "size": "small"
+        },
+        {
+          "shape": "diamond",
+          "count": 1,
+          "rotation": 2,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "diamond",
+          "count": 1,
+          "rotation": 0,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "hexagon",
+          "count": 1,
+          "rotation": 1,
+          "fill": "dashed",
+          "size": "medium"
+        },
+        {
+          "shape": "circle",
+          "count": 1,
+          "rotation": 2,
+          "fill": "dashed",
+          "size": "large"
+        }
+      ],
+      "missing": 8,
+      "options": [
+        {
+          "shape": "circle",
+          "count": 1,
+          "rotation": 0,
+          "fill": "dashed",
+          "size": "large"
+        },
+        {
+          "shape": "square",
+          "count": 1,
+          "rotation": 2,
+          "fill": "dashed",
+          "size": "large"
+        },
+        {
+          "shape": "circle",
+          "count": 2,
+          "rotation": 2,
+          "fill": "dashed",
+          "size": "large"
+        },
+        {
+          "shape": "circle",
+          "count": 1,
+          "rotation": 2,
+          "fill": "dashed",
+          "size": "large"
+        },
+        {
+          "shape": "circle",
+          "count": 1,
+          "rotation": 2,
+          "fill": "outline",
+          "size": "large"
+        },
+        {
+          "shape": "triangle",
+          "count": 1,
+          "rotation": 2,
+          "fill": "dashed",
+          "size": "large"
+        },
+        {
+          "shape": "circle",
+          "count": 3,
+          "rotation": 2,
+          "fill": "dashed",
+          "size": "large"
+        },
+        {
+          "shape": "circle",
+          "count": 1,
+          "rotation": 1,
+          "fill": "dashed",
+          "size": "large"
+        }
+      ],
+      "correct": 3
+    },
+    {
+      "id": "spm-E-04",
+      "number": 52,
+      "set": 5,
+      "matrix": [
+        {
+          "shape": "circle",
+          "count": 2,
+          "rotation": 1,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "square",
+          "count": 3,
+          "rotation": 1,
+          "fill": "solid",
+          "size": "small"
+        },
+        {
+          "shape": "triangle",
+          "count": 4,
+          "rotation": 1,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "square",
+          "count": 4,
+          "rotation": 2,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "triangle",
+          "count": 1,
+          "rotation": 2,
+          "fill": "solid",
+          "size": "small"
+        },
+        {
+          "shape": "diamond",
+          "count": 2,
+          "rotation": 2,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "triangle",
+          "count": 2,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "diamond",
+          "count": 3,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "small"
+        },
+        {
+          "shape": "hexagon",
+          "count": 4,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "medium"
+        }
+      ],
+      "missing": 8,
+      "options": [
+        {
+          "shape": "hexagon",
+          "count": 4,
+          "rotation": 3,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "circle",
+          "count": 4,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "hexagon",
+          "count": 1,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "hexagon",
+          "count": 4,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "hexagon",
+          "count": 4,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "square",
+          "count": 4,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "hexagon",
+          "count": 2,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "hexagon",
+          "count": 4,
+          "rotation": 1,
+          "fill": "solid",
+          "size": "medium"
+        }
+      ],
+      "correct": 4
+    },
+    {
+      "id": "spm-E-05",
+      "number": 53,
+      "set": 5,
+      "matrix": [
+        {
+          "shape": "square",
+          "count": 3,
+          "rotation": 2,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "triangle",
+          "count": 4,
+          "rotation": 2,
+          "fill": "outline",
+          "size": "small"
+        },
+        {
+          "shape": "diamond",
+          "count": 1,
+          "rotation": 2,
+          "fill": "solid",
+          "size": "small"
+        },
+        {
+          "shape": "square",
+          "count": 4,
+          "rotation": 2,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "triangle",
+          "count": 1,
+          "rotation": 2,
+          "fill": "dashed",
+          "size": "medium"
+        },
+        {
+          "shape": "diamond",
+          "count": 2,
+          "rotation": 2,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "square",
+          "count": 1,
+          "rotation": 2,
+          "fill": "outline",
+          "size": "large"
+        },
+        {
+          "shape": "triangle",
+          "count": 2,
+          "rotation": 2,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "diamond",
+          "count": 3,
+          "rotation": 2,
+          "fill": "dashed",
+          "size": "large"
+        }
+      ],
+      "missing": 8,
+      "options": [
+        {
+          "shape": "square",
+          "count": 3,
+          "rotation": 2,
+          "fill": "dashed",
+          "size": "large"
+        },
+        {
+          "shape": "circle",
+          "count": 3,
+          "rotation": 2,
+          "fill": "dashed",
+          "size": "large"
+        },
+        {
+          "shape": "diamond",
+          "count": 1,
+          "rotation": 2,
+          "fill": "dashed",
+          "size": "large"
+        },
+        {
+          "shape": "diamond",
+          "count": 3,
+          "rotation": 0,
+          "fill": "dashed",
+          "size": "large"
+        },
+        {
+          "shape": "diamond",
+          "count": 3,
+          "rotation": 2,
+          "fill": "outline",
+          "size": "large"
+        },
+        {
+          "shape": "diamond",
+          "count": 3,
+          "rotation": 2,
+          "fill": "dashed",
+          "size": "large"
+        },
+        {
+          "shape": "diamond",
+          "count": 2,
+          "rotation": 2,
+          "fill": "dashed",
+          "size": "large"
+        },
+        {
+          "shape": "diamond",
+          "count": 3,
+          "rotation": 1,
+          "fill": "dashed",
+          "size": "large"
+        }
+      ],
+      "correct": 5
+    },
+    {
+      "id": "spm-E-06",
+      "number": 54,
+      "set": 5,
+      "matrix": [
+        {
+          "shape": "triangle",
+          "count": 4,
+          "rotation": 3,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "triangle",
+          "count": 1,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "triangle",
+          "count": 2,
+          "rotation": 1,
+          "fill": "dashed",
+          "size": "medium"
+        },
+        {
+          "shape": "diamond",
+          "count": 4,
+          "rotation": 1,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "diamond",
+          "count": 1,
+          "rotation": 2,
+          "fill": "dashed",
+          "size": "medium"
+        },
+        {
+          "shape": "diamond",
+          "count": 2,
+          "rotation": 3,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "hexagon",
+          "count": 4,
+          "rotation": 3,
+          "fill": "dashed",
+          "size": "medium"
+        },
+        {
+          "shape": "hexagon",
+          "count": 1,
+          "rotation": 0,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "hexagon",
+          "count": 2,
+          "rotation": 1,
+          "fill": "solid",
+          "size": "medium"
+        }
+      ],
+      "missing": 8,
+      "options": [
+        {
+          "shape": "hexagon",
+          "count": 3,
+          "rotation": 1,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "circle",
+          "count": 2,
+          "rotation": 1,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "hexagon",
+          "count": 1,
+          "rotation": 1,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "hexagon",
+          "count": 2,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "hexagon",
+          "count": 2,
+          "rotation": 1,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "square",
+          "count": 2,
+          "rotation": 1,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "hexagon",
+          "count": 2,
+          "rotation": 1,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "hexagon",
+          "count": 2,
+          "rotation": 2,
+          "fill": "solid",
+          "size": "medium"
+        }
+      ],
+      "correct": 6
+    },
+    {
+      "id": "spm-E-07",
+      "number": 55,
+      "set": 5,
+      "matrix": [
+        {
+          "shape": "diamond",
+          "count": 1,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "diamond",
+          "count": 1,
+          "rotation": 1,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "diamond",
+          "count": 1,
+          "rotation": 2,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "diamond",
+          "count": 2,
+          "rotation": 1,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "diamond",
+          "count": 2,
+          "rotation": 2,
+          "fill": "dashed",
+          "size": "large"
+        },
+        {
+          "shape": "diamond",
+          "count": 2,
+          "rotation": 3,
+          "fill": "outline",
+          "size": "small"
+        },
+        {
+          "shape": "diamond",
+          "count": 3,
+          "rotation": 2,
+          "fill": "solid",
+          "size": "small"
+        },
+        {
+          "shape": "diamond",
+          "count": 3,
+          "rotation": 3,
+          "fill": "dashed",
+          "size": "medium"
+        },
+        {
+          "shape": "diamond",
+          "count": 3,
+          "rotation": 0,
+          "fill": "outline",
+          "size": "large"
+        }
+      ],
+      "missing": 8,
+      "options": [
+        {
+          "shape": "diamond",
+          "count": 3,
+          "rotation": 2,
+          "fill": "outline",
+          "size": "large"
+        },
+        {
+          "shape": "circle",
+          "count": 3,
+          "rotation": 0,
+          "fill": "outline",
+          "size": "large"
+        },
+        {
+          "shape": "diamond",
+          "count": 1,
+          "rotation": 0,
+          "fill": "outline",
+          "size": "large"
+        },
+        {
+          "shape": "diamond",
+          "count": 3,
+          "rotation": 1,
+          "fill": "outline",
+          "size": "large"
+        },
+        {
+          "shape": "diamond",
+          "count": 3,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "square",
+          "count": 3,
+          "rotation": 0,
+          "fill": "outline",
+          "size": "large"
+        },
+        {
+          "shape": "diamond",
+          "count": 2,
+          "rotation": 0,
+          "fill": "outline",
+          "size": "large"
+        },
+        {
+          "shape": "diamond",
+          "count": 3,
+          "rotation": 0,
+          "fill": "outline",
+          "size": "large"
+        }
+      ],
+      "correct": 7
+    },
+    {
+      "id": "spm-E-08",
+      "number": 56,
+      "set": 5,
+      "matrix": [
+        {
+          "shape": "hexagon",
+          "count": 2,
+          "rotation": 1,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "circle",
+          "count": 2,
+          "rotation": 2,
+          "fill": "dashed",
+          "size": "medium"
+        },
+        {
+          "shape": "square",
+          "count": 2,
+          "rotation": 3,
+          "fill": "dashed",
+          "size": "large"
+        },
+        {
+          "shape": "square",
+          "count": 2,
+          "rotation": 1,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "triangle",
+          "count": 2,
+          "rotation": 2,
+          "fill": "outline",
+          "size": "large"
+        },
+        {
+          "shape": "diamond",
+          "count": 2,
+          "rotation": 3,
+          "fill": "outline",
+          "size": "small"
+        },
+        {
+          "shape": "diamond",
+          "count": 2,
+          "rotation": 1,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "hexagon",
+          "count": 2,
+          "rotation": 2,
+          "fill": "solid",
+          "size": "small"
+        },
+        {
+          "shape": "circle",
+          "count": 2,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "medium"
+        }
+      ],
+      "missing": 8,
+      "options": [
+        {
+          "shape": "circle",
+          "count": 2,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "square",
+          "count": 2,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "circle",
+          "count": 1,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "circle",
+          "count": 2,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "circle",
+          "count": 2,
+          "rotation": 3,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "triangle",
+          "count": 2,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "circle",
+          "count": 3,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "circle",
+          "count": 2,
+          "rotation": 1,
+          "fill": "solid",
+          "size": "medium"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "spm-E-09",
+      "number": 57,
+      "set": 5,
+      "matrix": [
+        {
+          "shape": "circle",
+          "count": 3,
+          "rotation": 2,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "square",
+          "count": 4,
+          "rotation": 2,
+          "fill": "outline",
+          "size": "large"
+        },
+        {
+          "shape": "triangle",
+          "count": 1,
+          "rotation": 2,
+          "fill": "outline",
+          "size": "small"
+        },
+        {
+          "shape": "square",
+          "count": 1,
+          "rotation": 3,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "triangle",
+          "count": 2,
+          "rotation": 3,
+          "fill": "outline",
+          "size": "large"
+        },
+        {
+          "shape": "diamond",
+          "count": 3,
+          "rotation": 3,
+          "fill": "outline",
+          "size": "small"
+        },
+        {
+          "shape": "triangle",
+          "count": 3,
+          "rotation": 0,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "diamond",
+          "count": 4,
+          "rotation": 0,
+          "fill": "outline",
+          "size": "large"
+        },
+        {
+          "shape": "hexagon",
+          "count": 1,
+          "rotation": 0,
+          "fill": "outline",
+          "size": "small"
+        }
+      ],
+      "missing": 8,
+      "options": [
+        {
+          "shape": "circle",
+          "count": 1,
+          "rotation": 0,
+          "fill": "outline",
+          "size": "small"
+        },
+        {
+          "shape": "hexagon",
+          "count": 1,
+          "rotation": 0,
+          "fill": "outline",
+          "size": "small"
+        },
+        {
+          "shape": "hexagon",
+          "count": 2,
+          "rotation": 0,
+          "fill": "outline",
+          "size": "small"
+        },
+        {
+          "shape": "hexagon",
+          "count": 1,
+          "rotation": 1,
+          "fill": "outline",
+          "size": "small"
+        },
+        {
+          "shape": "hexagon",
+          "count": 1,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "small"
+        },
+        {
+          "shape": "square",
+          "count": 1,
+          "rotation": 0,
+          "fill": "outline",
+          "size": "small"
+        },
+        {
+          "shape": "hexagon",
+          "count": 3,
+          "rotation": 0,
+          "fill": "outline",
+          "size": "small"
+        },
+        {
+          "shape": "hexagon",
+          "count": 1,
+          "rotation": 2,
+          "fill": "outline",
+          "size": "small"
+        }
+      ],
+      "correct": 1
+    },
+    {
+      "id": "spm-E-10",
+      "number": 58,
+      "set": 5,
+      "matrix": [
+        {
+          "shape": "square",
+          "count": 4,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "triangle",
+          "count": 1,
+          "rotation": 3,
+          "fill": "dashed",
+          "size": "large"
+        },
+        {
+          "shape": "diamond",
+          "count": 2,
+          "rotation": 3,
+          "fill": "outline",
+          "size": "large"
+        },
+        {
+          "shape": "square",
+          "count": 1,
+          "rotation": 3,
+          "fill": "outline",
+          "size": "small"
+        },
+        {
+          "shape": "triangle",
+          "count": 2,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "small"
+        },
+        {
+          "shape": "diamond",
+          "count": 3,
+          "rotation": 3,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "square",
+          "count": 2,
+          "rotation": 3,
+          "fill": "dashed",
+          "size": "medium"
+        },
+        {
+          "shape": "triangle",
+          "count": 3,
+          "rotation": 3,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "diamond",
+          "count": 4,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "medium"
+        }
+      ],
+      "missing": 8,
+      "options": [
+        {
+          "shape": "diamond",
+          "count": 1,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "circle",
+          "count": 4,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "diamond",
+          "count": 4,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "diamond",
+          "count": 4,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "diamond",
+          "count": 4,
+          "rotation": 3,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "square",
+          "count": 4,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "diamond",
+          "count": 2,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "diamond",
+          "count": 4,
+          "rotation": 1,
+          "fill": "solid",
+          "size": "medium"
+        }
+      ],
+      "correct": 2
+    },
+    {
+      "id": "spm-E-11",
+      "number": 59,
+      "set": 5,
+      "matrix": [
+        {
+          "shape": "triangle",
+          "count": 1,
+          "rotation": 0,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "triangle",
+          "count": 2,
+          "rotation": 1,
+          "fill": "outline",
+          "size": "small"
+        },
+        {
+          "shape": "triangle",
+          "count": 3,
+          "rotation": 2,
+          "fill": "solid",
+          "size": "small"
+        },
+        {
+          "shape": "diamond",
+          "count": 1,
+          "rotation": 2,
+          "fill": "outline",
+          "size": "small"
+        },
+        {
+          "shape": "diamond",
+          "count": 2,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "small"
+        },
+        {
+          "shape": "diamond",
+          "count": 3,
+          "rotation": 0,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "hexagon",
+          "count": 1,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "small"
+        },
+        {
+          "shape": "hexagon",
+          "count": 2,
+          "rotation": 1,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "hexagon",
+          "count": 3,
+          "rotation": 2,
+          "fill": "outline",
+          "size": "small"
+        }
+      ],
+      "missing": 8,
+      "options": [
+        {
+          "shape": "hexagon",
+          "count": 3,
+          "rotation": 0,
+          "fill": "outline",
+          "size": "small"
+        },
+        {
+          "shape": "circle",
+          "count": 3,
+          "rotation": 2,
+          "fill": "outline",
+          "size": "small"
+        },
+        {
+          "shape": "hexagon",
+          "count": 1,
+          "rotation": 2,
+          "fill": "outline",
+          "size": "small"
+        },
+        {
+          "shape": "hexagon",
+          "count": 3,
+          "rotation": 2,
+          "fill": "outline",
+          "size": "small"
+        },
+        {
+          "shape": "hexagon",
+          "count": 3,
+          "rotation": 2,
+          "fill": "solid",
+          "size": "small"
+        },
+        {
+          "shape": "square",
+          "count": 3,
+          "rotation": 2,
+          "fill": "outline",
+          "size": "small"
+        },
+        {
+          "shape": "hexagon",
+          "count": 2,
+          "rotation": 2,
+          "fill": "outline",
+          "size": "small"
+        },
+        {
+          "shape": "hexagon",
+          "count": 3,
+          "rotation": 1,
+          "fill": "outline",
+          "size": "small"
+        }
+      ],
+      "correct": 3
+    },
+    {
+      "id": "spm-E-12",
+      "number": 60,
+      "set": 5,
+      "matrix": [
+        {
+          "shape": "diamond",
+          "count": 2,
+          "rotation": 1,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "diamond",
+          "count": 2,
+          "rotation": 2,
+          "fill": "solid",
+          "size": "large"
+        },
+        {
+          "shape": "diamond",
+          "count": 2,
+          "rotation": 3,
+          "fill": "dashed",
+          "size": "small"
+        },
+        {
+          "shape": "diamond",
+          "count": 3,
+          "rotation": 2,
+          "fill": "outline",
+          "size": "small"
+        },
+        {
+          "shape": "diamond",
+          "count": 3,
+          "rotation": 3,
+          "fill": "solid",
+          "size": "medium"
+        },
+        {
+          "shape": "diamond",
+          "count": 3,
+          "rotation": 0,
+          "fill": "dashed",
+          "size": "large"
+        },
+        {
+          "shape": "diamond",
+          "count": 4,
+          "rotation": 3,
+          "fill": "outline",
+          "size": "large"
+        },
+        {
+          "shape": "diamond",
+          "count": 4,
+          "rotation": 0,
+          "fill": "solid",
+          "size": "small"
+        },
+        {
+          "shape": "diamond",
+          "count": 4,
+          "rotation": 1,
+          "fill": "dashed",
+          "size": "medium"
+        }
+      ],
+      "missing": 8,
+      "options": [
+        {
+          "shape": "diamond",
+          "count": 4,
+          "rotation": 1,
+          "fill": "outline",
+          "size": "medium"
+        },
+        {
+          "shape": "circle",
+          "count": 4,
+          "rotation": 1,
+          "fill": "dashed",
+          "size": "medium"
+        },
+        {
+          "shape": "diamond",
+          "count": 1,
+          "rotation": 1,
+          "fill": "dashed",
+          "size": "medium"
+        },
+        {
+          "shape": "diamond",
+          "count": 4,
+          "rotation": 0,
+          "fill": "dashed",
+          "size": "medium"
+        },
+        {
+          "shape": "diamond",
+          "count": 4,
+          "rotation": 1,
+          "fill": "dashed",
+          "size": "medium"
+        },
+        {
+          "shape": "square",
+          "count": 4,
+          "rotation": 1,
+          "fill": "dashed",
+          "size": "medium"
+        },
+        {
+          "shape": "diamond",
+          "count": 2,
+          "rotation": 1,
+          "fill": "dashed",
+          "size": "medium"
+        },
+        {
+          "shape": "diamond",
+          "count": 4,
+          "rotation": 2,
+          "fill": "dashed",
+          "size": "medium"
+        }
+      ],
+      "correct": 4
+    }
+  ]
+}
